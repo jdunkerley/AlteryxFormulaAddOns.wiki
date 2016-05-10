@@ -25,3 +25,21 @@ Gets the part of `Text` after the `Delimiter`.
 - If `Delimiter` is not found within the `Text`, the the whole `Text` value will be returned.
 
 ## Split ##
+
+# Deprecated Functions #
+
+The following functions have been added to Alteryx in version 10. They are still the [StringUtils.xml](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/StringUtils.xml) but commented out. Should you wish to use these functions just uncomment the sections in the XML. 
+
+## Contains ##
+
+**Syntax**: `CONTAINS([Text], [Target])`
+
+Returns `TRUE` if `Target` is contained in `Text`.
+
+- If both `Text` and `Target` are `NULL`, returns true.
+- If `Text` is `NULL` and `Target` is not, then the function will return false.
+- If `Target` is `NULL` or an empty string, and `Text` is not, returns true.
+
+## StartsWith ##
+
+## EndsWith ##
