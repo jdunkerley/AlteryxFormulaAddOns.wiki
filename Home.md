@@ -7,19 +7,21 @@ This Wiki contains documentation and examples of the various function as well as
 ## Goal
 
 The idea of this project is to:
-- provide a set of useful functions to make data preparation and analysis even simpler within Alteryx
-- increase exposure to the formula add in SDK.**
+- provide a set of useful functions to make data preparation and analysis simpler and easier
 
-This project started to make string filtering easier within version 9 with the creation of three simple XML based functions:
+ This project started to make string filtering easier within version 9 with the creation of three simple XML based functions: *These are now part of version 10, and commented out in this project*
+ - StartsWith
+ - EndsWith
+ - Contains.
+ 
+- increase exposure to the formula add in SDK.
 
-- StartsWith
-- EndsWith
-- Contains.
+ Alteryx provides a great SDK for creating both custom tools and new formula. Part of the goals of this project is to create a set of sample XML and C++ functions people could use as basis to create their own.
 
-*These are now part of version 10, and commented out in this project*
+## Contents
 
-Creating generally se
-
-## Project Structure
-
-## Developing 
+- Project Structure
+- Function Reference
+- Installation
+- Create A New XML Function
+- Create A New C++ Function
