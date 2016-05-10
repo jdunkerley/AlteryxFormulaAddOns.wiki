@@ -28,7 +28,7 @@ Gets the part of `Text` after the `Delimiter`.
 
 # Deprecated Functions #
 
-The following functions have been added to Alteryx in version 10. They are still the [StringUtils.xml](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/StringUtils.xml) but commented out. Should you wish to use these functions just uncomment the sections in the XML. 
+The following functions have been added to Alteryx in version 10. They are still contained within the [StringUtils.xml](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/StringUtils.xml) but commented out. Should you wish to use these functions just uncomment the sections in the XML. 
 
 ## Contains ##
 
