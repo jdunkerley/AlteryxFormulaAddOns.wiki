@@ -2,7 +2,7 @@
 
 A set of utility functions for Alteryx based off the XML and C++ SDK. 
 
-This Wiki contains documentation and examples of the various function as well as some details on installation and also a little on creating new functions.
+This wiki contains documentation and examples of how to use the various function, as well as some details on installation. It also contains some notes and tips for developers wanting to creating new functions.
 
 ## Goals
 
