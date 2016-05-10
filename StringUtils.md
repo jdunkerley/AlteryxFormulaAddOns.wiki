@@ -1,5 +1,3 @@
-# String Utils #
-
 This provides a few extension methods for working with strings within Alteryx. As Alteryx represents Dates, Times and DateTimes as strings they can also be used on those types.
 
 **All functions will be added to the String category in the function list.**
