@@ -4,7 +4,7 @@ A set of utility functions for Alteryx based off the XML and C++ SDK.
 
 This Wiki contains documentation and examples of the various function as well as some details on installation and also a little on creating new functions.
 
-## Goal
+## Goals
 
 The idea of this project is to:
 - provide a set of useful functions to make data preparation and analysis simpler and easier
@@ -17,11 +17,3 @@ The idea of this project is to:
 - increase exposure to the formula add in SDK.
 
  Alteryx provides a great SDK for creating both custom tools and new formula. Part of the goals of this project is to create a set of sample XML and C++ functions people could use as basis to create their own.
-
-## Contents
-
-- Project Structure
-- Function Reference
-- Installation
-- Create A New XML Function
-- Create A New C++ Function
