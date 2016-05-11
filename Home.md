@@ -20,4 +20,4 @@ The idea of this project is to:
 
 ## Contents
 
-- [[Function List|FunctionList.md]]
+- [[Function List|FunctionList]]
