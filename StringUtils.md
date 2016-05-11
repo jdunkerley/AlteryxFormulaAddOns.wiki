@@ -6,6 +6,11 @@ This provides a few extension methods for working with strings within Alteryx. A
 
 **Syntax**: `LEFTPART([Text], [Delimiter])`
 
+**Examples**:
+- `LEFTPART('Hello World',' ')` *returns* `'Hello'`
+- `LEFTPART('Hello',' ')` *returns* `'Hello'`
+- `LEFTPART('This is some text',' is ')` *returns* `'This'`
+
 Gets the part of `Text` before the `Delimiter`. 
 
 - The `Delimiter` can be longer than a single character.
@@ -16,6 +21,11 @@ Gets the part of `Text` before the `Delimiter`.
 ## RightPart ##
 
 **Syntax**: `RIGHTPART([Text], [Delimiter])`
+
+**Examples**:
+- `RIGHTPART('Hello World',' ')` *returns* `'World'`
+- `RIGHTPART('Hello',' ')` *returns* `'Hello'`
+- `RIGHTPART('This is some text',' is ')` *returns* `'some text'`
 
 Gets the part of `Text` after the `Delimiter`. 
 
