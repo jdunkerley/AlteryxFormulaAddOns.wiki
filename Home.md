@@ -17,3 +17,7 @@ The idea of this project is to:
 - increase exposure to the formula add in SDK.
 
  Alteryx provides a great SDK for creating both custom tools and new formula. Part of the goals of this project is to create a set of sample XML and C++ functions people could use as basis to create their own.
+
+## Contents
+
+- [[Function List|FunctionList.md]]
