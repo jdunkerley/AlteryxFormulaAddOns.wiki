@@ -20,4 +20,13 @@ The idea of this project is to:
 
 ## Contents
 
+- [[Installation|Installation]]
 - [[Function List|FunctionList]]
+  -  [[Miscellaneous Functions|MiscUtils]]
+  -  [[Math Functions|MathUtils]]
+  -  [[Date and Time Functions|DateUtils]]
+  -  [[String Functions|StringUtils]]
+- [[Project Structure|ProjectStructure]]
+- [[Creating a XML Function|DevelopXML]]
+- [[Creating a C++ Function|DevelopCpp]
+- [[Unit Testing|UnitTests]]
