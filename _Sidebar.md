@@ -9,7 +9,7 @@
   
 **Developing Functions**
   
-- [[Project Structure|ProjectStructure]]
+- [[Project Structure|Project-Structure]]
   - [[Creating a XML Function|DevelopXML]]
   - [[Creating a C++ Function|DevelopCpp]]
 - [[Unit Testing|UnitTests]]
