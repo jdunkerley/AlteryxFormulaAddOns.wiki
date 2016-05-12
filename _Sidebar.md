@@ -1,9 +1,9 @@
-**[[Home|Alteryx-Formula-Add-Ons]]**
+**[[Home|Home]]**
 
 - [[Installation|Installation]]
 - [[Function List|Function-List]]
   - [[Miscellaneous Functions|Miscellaneous-Functions-(MiscUtils.xml)]]
-  - [[Math Functions|MathUtils]]
+  - [[Math Functions|Math-Functions-(MathUtils.xml)]]
   - [[Date and Time Functions|DateUtils]]
   - [[String Functions|String-Functions-(StringUtils.xml)]]
   
@@ -12,4 +12,4 @@
 - [[Project Structure|Project-Structure]]
   - [[Creating a XML Function|DevelopXML]]
   - [[Creating a C++ Function|DevelopCpp]]
-- [[Unit Testing|UnitTests]]
+- [[Unit Testing|Unit-Tests]]
