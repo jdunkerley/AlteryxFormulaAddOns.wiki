@@ -1,11 +1,11 @@
 **[[Home|Home]]**
 
 - [[Installation|Installation]]
-- [[Function List|FunctionList]]
-  - [[Miscellaneous Functions|MiscUtils]]
+- [[Function List|Function-List]]
+  - [[Miscellaneous Functions|Miscellaneous-Functions-(MiscUtils.xml)]]
   - [[Math Functions|MathUtils]]
   - [[Date and Time Functions|DateUtils]]
-  - [[String Functions|StringUtils]]
+  - [[String Functions|String-Functions-(StringUtils.xml)]]
   
 **Developing Functions**
   

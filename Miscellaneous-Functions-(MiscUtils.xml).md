@@ -1,0 +1,40 @@
+This provides a few additional general methods for data preparation.
+
+Each function listed below states the category it is added to.
+
+**Unit tests for all these functions in [MiscUtils.Test]() folder.**
+
+## IfNull ##
+
+*Added to `Specialized` category*
+
+**Syntax**: `IFNULL(Value, ValueIfNull)`
+
+**Examples**:
+
+- `IFNULL('A', 'B')` *returns* `A`
+- `IFNULL(NULL, 'B')` *returns* `B`
+
+If the first parameter is `NULL`, returns the second parameter.
+
+- If both `Value` and `ValueIfNull` are `NULL`, returns `NULL`.
+
+## COALESCE ##
+
+*Added to `Specialized` category*
+
+*C++ Function - Coalesce*
+
+**Syntax**: `COALESCE(Value1, Value2, ...)` *Takes variable number of parameters.*
+
+**Examples**:
+
+- `COALESCE('A', 'B')` *returns* `A`
+- `COALESCE(NULL, 'B')` *returns* `B`
+- `COALESCE(NULL, NULL< 'C')` *returns* `C`
+
+Generalised version of `IfNull`, returns the first parameter which is not `NULL`.
+
+- All parameters must be same general type (numeric vs text (including dates/datetimes as text)).
+- Minimum of 2 parameters, but can be as many as you need.
+- If all parameters are null, returns `NULL`.

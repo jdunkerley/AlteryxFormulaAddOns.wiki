@@ -1,6 +1,6 @@
 ### MiscUtils
 
-General functions
+General functions.
 
 - `IfNull`: If first value is null return second
 - `Coalesce`: Given list of values return first non null value *(C++)*
@@ -19,7 +19,7 @@ Math based functions that I havent got a better home for!
 
 ### DateUtils
 
-Some useful date functions. 
+Some useful date functions.
 
 #### Date Time Creation Functions (Currently Just Concatenation)
 
@@ -57,7 +57,7 @@ Some useful date functions.
 
 ### StringUtils
 
-String manipulation
+String manipulation.
 
 - `LeftPart`: Gets the text before the first instance of a separator
 - `RightPart`: Gets the text after the first instance of a separator
