@@ -3,19 +3,19 @@
 General functions
 
 - [IfNull](Miscellaneous-Functions-(MiscUtils.xml)#ifnull): If first value is null return second
-- [Coalesce](Miscellaneous-Functions-(MiscUtils.xml)#coalesce): Given list of values return first non null value *(C++)*
+- [Coalesce](Miscellaneous-Functions-(MiscUtils.xml)#coalesce): Given list of values return first non null value
 
 ### MathUtils
 
 Math based functions that I havent got a better home for!
 
 - `Modulo`: General Double Based Modulo function
-- `HexBinX`: Given an X,Y point and optional radius, get X co-ordinate of bin's centre *(C++)*
-- `HexBinY`: Given an X,Y point and optional radius get Y co-ordinate of bin's centre *(C++)* 
+- `HexBinX`: Given an X,Y point and optional radius, get X co-ordinate of bin's centre
+- `HexBinY`: Given an X,Y point and optional radius get Y co-ordinate of bin's centre 
 - `Rand_Triangular`: Given a uniform random number transform into a triangular distributed random
-- `Avg`: Average of a list of values ignoring `NULL` *(C++)*
-- `Count`: Count of a list of values ignoring `NULL` *(C++)*
-- `Sum`: Sum of a list of values ignoring `NULL` *(C++)*
+- `Avg`: Average of a list of values ignoring `NULL`
+- `Count`: Count of a list of values ignoring `NULL`
+- `Sum`: Sum of a list of values ignoring `NULL`
 
 ### DateUtils
 
@@ -61,7 +61,7 @@ String manipulation
 
 - [LeftPart](String-Functions-(StringUtils.xml)#leftpart): Gets the text before the first instance of a separator
 - [RightPart](String-Functions-(StringUtils.xml)#rightpart): Gets the text after the first instance of a separator
-- [Split](String-Functions-(StringUtils.xml)#split): Splits a string into tokens and then returns the specified instance *(C++)*
+- [Split](String-Functions-(StringUtils.xml)#split): Splits a string into tokens and then returns the specified instance
 
 #### Retired Functions
 
