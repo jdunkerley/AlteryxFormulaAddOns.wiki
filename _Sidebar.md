@@ -1,4 +1,4 @@
-**[[Home|Home]]**
+**[[Home|Alteryx-Formula-Add-Ons]]**
 
 - [[Installation|Installation]]
 - [[Function List|Function-List]]
