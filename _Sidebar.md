@@ -4,7 +4,7 @@
 - [[Function List|Function-List]]
   - [[Miscellaneous Functions|Miscellaneous-Functions-(MiscUtils.xml)]]
   - [[Math Functions|Math-Functions-(MathUtils.xml)]]
-  - [[Date and Time Functions|DateUtils]]
+  - [[Date and Time Functions|Date-and-Time-Functions-(DateUtils.xml)]]
   - [[String Functions|String-Functions-(StringUtils.xml)]]
   
 **Developing Functions**
