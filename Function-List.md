@@ -2,8 +2,8 @@
 
 General functions
 
-- [[IfNull|Miscellaneous-Functions-(MiscUtils.xml)]](#ifnull): If first value is null return second
-- [[Coalesce|Miscellaneous-Functions-(MiscUtils.xml)]](#coalesce): Given list of values return first non null value *(C++)*
+- [[IfNull|Miscellaneous-Functions-(MiscUtils.xml)](#ifnull)]: If first value is null return second
+- [[Coalesce|Miscellaneous-Functions-(MiscUtils.xml)](#coalesce)]: Given list of values return first non null value *(C++)*
 
 ### MathUtils
 
