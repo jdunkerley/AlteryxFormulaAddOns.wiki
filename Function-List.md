@@ -55,7 +55,7 @@ Some useful date functions.
 - `BusinessDays`: Number of weekdays between two dates
 - `IsLeapYear`: Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
 
-### [[StringUtils|String-Functions-(StringUtils.xml]]
+### [[StringUtils|String-Functions-(StringUtils.xml)]]
 
 String manipulation
 
