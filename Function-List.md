@@ -5,17 +5,17 @@ General functions
 - [IfNull](Miscellaneous-Functions-(MiscUtils.xml)#ifnull): If first value is null return second
 - [Coalesce](Miscellaneous-Functions-(MiscUtils.xml)#coalesce): Given list of values return first non null value
 
-### MathUtils
+### [[MathUtils|Math-Functions-(MathUtils.xml)]]
 
 Math based functions that I havent got a better home for!
 
-- `Modulo`: General Double Based Modulo function
-- `HexBinX`: Given an X,Y point and optional radius, get X co-ordinate of bin's centre
-- `HexBinY`: Given an X,Y point and optional radius get Y co-ordinate of bin's centre 
-- `Rand_Triangular`: Given a uniform random number transform into a triangular distributed random
-- `Avg`: Average of a list of values ignoring `NULL`
-- `Count`: Count of a list of values ignoring `NULL`
-- `Sum`: Sum of a list of values ignoring `NULL`
+- [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
+- [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
+- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
+- [Rand_Triangular](Math-Functions-(MathUtils.xml)#rand_triangular): Given a uniform random number transform into a triangular distributed random
+- [Avg](Math-Functions-(MathUtils.xml)#avg): Average of a list of values ignoring `NULL`
+- [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL`
+- [Sum](Math-Functions-(MathUtils.xml)#sum): Sum of a list of values ignoring `NULL`
 
 ### DateUtils
 

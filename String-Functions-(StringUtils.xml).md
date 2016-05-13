@@ -5,7 +5,7 @@ As Alteryx represents Dates, Times and DateTimes as strings they can also be use
 
 **All functions will be added to the String category in the function list.**
 
-**Unit tests for all these functions in [StringUtils.Test]() folder.**
+**Unit tests for all these functions in [StringUtils.Test](https://github.com/jdunkerley/AlteryxFormulaAddOns/tree/master/StringUtils.Test) folder.**
 
 ## LeftPart ##
 

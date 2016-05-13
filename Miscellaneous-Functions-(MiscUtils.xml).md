@@ -2,7 +2,7 @@ This provides a few additional general methods for data preparation.
 
 Each function listed below states the category it is added to.
 
-**Unit tests for all these functions in [MiscUtils.Test]() folder.**
+**Unit tests for all these functions in [MiscUtils.Test](https://github.com/jdunkerley/AlteryxFormulaAddOns/tree/master/MiscUtils.Test) folder.**
 
 ## IfNull ##
 
