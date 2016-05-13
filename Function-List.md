@@ -17,43 +17,43 @@ Math based functions that I havent got a better home for!
 - [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL`
 - [Sum](Math-Functions-(MathUtils.xml)#sum): Sum of a list of values ignoring `NULL`
 
-### DateUtils
+### [[DateUtils|Date-and-Time-Functions-(DateUtils.xml)]]
 
-Some useful date functions. 
+Some additional functions for working with Dates and to a certain extent Times.
 
 #### Date Time Creation Functions (Currently Just Concatenation)
 
-- `MakeDate`: Create a new date from Year, Month, Day
-- `MakeTime`: Create a new time from Hour, Minute, Second
-- `MakeDateTime`: Create a new `DateTime` from Year, Month, Day, Hour, Minute, Second
-- `ToDate`: Truncate a `DateTime` to a `Date`
-- `ToDateTime`: Appends midnight to a `Date` to create a `DateTime`
+- [MakeDate](Date-and-Time-Functions-(DateUtils.xml)#makedate): Create a new date from Year, Month, Day
+- [MakeTime](Date-and-Time-Functions-(DateUtils.xml)#maketime): Create a new time from Hour, Minute, Second
+- [MakeDateTime](Date-and-Time-Functions-(DateUtils.xml)#makedatetime): Create a new `DateTime` from Year, Month, Day, Hour, Minute, Second
+- [ToDate](Date-and-Time-Functions-(DateUtils.xml)#todate): Truncate a `DateTime` to a `Date`
+- [ToDateTime](Date-and-Time-Functions-(DateUtils.xml)#todatetime): Appends midnight to a `Date` to create a `DateTime`
 
 #### Date Part Functions (returns numbers)
 
-- `Day`: Get the day of the Month [1-31]
-- `Month`: Gets the month number [1-12]
-- `Year`: Gets the four digit year
-- `WeekDay`: Gets the day of the week [Sunday (0) through to Saturday (6)]
-- `Quarter`: Gets the quarter of the date [1-4]
-- `OrdinalDay`: Gets the day of the year [1-366]
+- [Day](Date-and-Time-Functions-(DateUtils.xml)#day): Get the day of the Month [1-31]
+- [Month](Date-and-Time-Functions-(DateUtils.xml)#month): Gets the month number [1-12]
+- [Year](Date-and-Time-Functions-(DateUtils.xml)#year): Gets the four digit year
+- [WeekDay](Date-and-Time-Functions-(DateUtils.xml)#weekday): Gets the day of the week [Sunday (0) through to Saturday (6)]
+- [Quarter](Date-and-Time-Functions-(DateUtils.xml)#quarter): Gets the quarter of the date [1-4]
+- [OrdinalDay](Date-and-Time-Functions-(DateUtils.xml)#ordinalday): Gets the day of the year [1-366]
 
 #### Period Start and End
 
-- `WeekStart`: Get first Sunday before or equal to date
-- `WeekEnd`: Get first Saturday after or equal to date
-- `MonthStart`: Get First Day of Month
-- `MonthEnd`: Get Last Day of Month
-- `QuarterStart`: Get First Day of Quarter
-- `QuarterEnd`: Get Last Day of Quarter
-- `YearStart`: Get First Day of Year
-- `YearEnd`: Get Last Day of Year
+- [WeekStart](Date-and-Time-Functions-(DateUtils.xml)#weekstart): Get first Sunday before or equal to date
+- [WeekEnd](Date-and-Time-Functions-(DateUtils.xml)#weekend): Get first Saturday after or equal to date
+- [MonthStart](Date-and-Time-Functions-(DateUtils.xml)#monthstart): Get First Day of Month
+- [MonthEnd](Date-and-Time-Functions-(DateUtils.xml)#monthend): Get Last Day of Month
+- [QuarterStart](Date-and-Time-Functions-(DateUtils.xml)#quarterstart): Get First Day of Quarter
+- [QuarterEnd](Date-and-Time-Functions-(DateUtils.xml)#quarterend): Get Last Day of Quarter
+- [YearStart](Date-and-Time-Functions-(DateUtils.xml)#yearstart): Get First Day of Year
+- [YearEnd](Date-and-Time-Functions-(DateUtils.xml)#yearend): Get Last Day of Year
 
 #### Other Date Functions
 
-- `DateAdd`: Equivalent to [DateTimeAdd](http://downloads.alteryx.com/Alteryx8.6.2/WebHelp/Reference/DateTimeFunctions.htm) but returning a Date
-- `BusinessDays`: Number of weekdays between two dates
-- `IsLeapYear`: Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
+- [DateAdd](Date-and-Time-Functions-(DateUtils.xml)#dateadd): Equivalent to [DateTimeAdd](http://downloads.alteryx.com/Alteryx8.6.2/WebHelp/Reference/DateTimeFunctions.htm) but returning a Date
+- [BusinessDays](Date-and-Time-Functions-(DateUtils.xml)#businessdays): Number of weekdays between two dates
+- [IsLeapYear](Date-and-Time-Functions-(DateUtils.xml)#isleapyear): Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
 
 ### [[StringUtils|String-Functions-(StringUtils.xml)]]
 
