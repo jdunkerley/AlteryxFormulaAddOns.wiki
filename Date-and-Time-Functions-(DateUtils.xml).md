@@ -138,18 +138,103 @@ Returns the quarter of the date as a number (1 - 4).
 
 Returns the day of the year as a number (1 - 366).
 
-#### Period Start and End
+## WeekStart ##
 
-- `WeekStart`: Get first Sunday before or equal to date
-- `WeekEnd`: Get first Saturday after or equal to date
-- `MonthStart`: Get First Day of Month
-- `MonthEnd`: Get Last Day of Month
-- `QuarterStart`: Get First Day of Quarter
-- `QuarterEnd`: Get Last Day of Quarter
-- `YearStart`: Get First Day of Year
-- `YearEnd`: Get Last Day of Year
+**Syntax**: `WEEKSTART(DateTime)`
 
-#### Other Date Functions
+**Examples**:
+
+- `WEEKSTART('2010-12-31')` *returns* `2010-12-26`
+- `WEEKSTART('2010-12-31 11:22:33')` *returns* `2010-12-26`
+- `WEEKSTART('2012-01-01')` *returns* `2012-01-01`
+
+Returns the nearest Sunday less than or equal to `DateTime`.
+
+## WeekEnd ##
+
+**Syntax**: `WEEKEND(DateTime)`
+
+**Examples**:
+
+- `WEEKEND('2010-12-31')` *returns* `2011-01-01`
+- `WEEKEND('2010-12-31 11:22:33')` *returns* `2011-01-01`
+- `WEEKEND('2012-01-01')` *returns* `2012-01-07`
+
+Returns the nearest Saturday greater than or equal to `DateTime`.
+
+## MonthStart ##
+
+**Syntax**: `MONTHSTART(DateTime)`
+
+**Examples**:
+
+- `MONTHSTART('2010-12-31')` *returns* `2010-12-01`
+- `MONTHSTART('2010-12-31 11:22:33')` *returns* `2010-12-01`
+- `MONTHSTART('2012-01-01')` *returns* `2012-01-01`
+
+Returns the first day of the month of `DateTime`.
+
+## MonthEnd ##
+
+**Syntax**: `MONTHEND(DateTime)`
+
+**Examples**:
+
+- `MONTHEND('2010-12-31')` *returns* `2010-12-01`
+- `MONTHEND('2010-12-31 11:22:33')` *returns* `2010-12-01`
+- `MONTHEND('2012-01-01')` *returns* `2012-01-01`
+
+Returns the last day of the month of `DateTime`.
+
+## QuarterStart ##
+
+**Syntax**: `QUARTERSTART(DateTime)`
+
+**Examples**:
+
+- `QUARTERSTART('2010-12-31')` *returns* `2010-01-01`
+- `QUARTERSTART('2010-12-31 11:22:33')` *returns* `2010-01-01`
+- `QUARTERSTART('2012-01-01')` *returns* `2012-01-01`
+
+Returns the first day of the quarter of `DateTime`.
+
+## QuarterEnd ##
+
+**Syntax**: `QUARTEREND(DateTime)`
+
+**Examples**:
+
+- `QUARTEREND('2010-12-31')` *returns* `2010-12-31`
+- `QUARTEREND('2010-12-31 11:22:33')` *returns* `2010-12-31`
+- `QUARTEREND('2012-01-01')` *returns* `2012-12-31`
+
+Returns the last day of the quarter of `DateTime`.
+
+## YearStart ##
+
+**Syntax**: `YEARSTART(DateTime)`
+
+**Examples**:
+
+- `YEARSTART('2010-12-31')` *returns* `2010-01-01`
+- `YEARSTART('2010-12-31 11:22:33')` *returns* `2010-01-01`
+- `YEARSTART('2012-01-01')` *returns* `2012-01-01`
+
+Returns the first day of the year of `DateTime`.
+
+## YearEnd ##
+
+**Syntax**: `YEAREND(DateTime)`
+
+**Examples**:
+
+- `YEAREND('2010-12-31')` *returns* `2010-12-31`
+- `YEAREND('2010-12-31 11:22:33')` *returns* `2010-12-31`
+- `YEAREND('2012-01-01')` *returns* `2012-12-31`
+
+Returns the last day of the year of `DateTime`.
+
+
 
 - `DateAdd`: Equivalent to [DateTimeAdd](http://downloads.alteryx.com/Alteryx8.6.2/WebHelp/Reference/DateTimeFunctions.htm) but returning a Date
 - `BusinessDays`: Number of weekdays between two dates
