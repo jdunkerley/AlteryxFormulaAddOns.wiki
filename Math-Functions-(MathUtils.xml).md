@@ -64,13 +64,35 @@ Given a point (X, Y), returns the Y co-ordinate of the center of hexagonal bin c
 
 ## RAND_TRIANGULAR ##
 
+**Syntax**: `RAND_TRIANGULAR(P, Min, Mode, Max)`
+
+**Examples**:
+
+- `RAND_TRIANGULAR(0, 0, 1, 2)` *returns* `0`
+- `RAND_TRIANGULAR(1, 0, 1, 2)` *returns* `2`
+- `RAND_TRIANGULAR(0.5, 0, 1, 2)` *returns* `1`
+
+Given a probability, `P`, convert into the value on a Triagular distribution with range (`Min`, `Max`) and mode equal to `Mode`.
+
+- If `P` is less than `0` or greater than `1`, returns `NULL`.
+- Use the `Rand()` function to generate a random value of `P`.
+
 ## AVG ##
 
 *C++ Function - Average*
 
 **Syntax**: `AVG(Value1, Value2, ...)` *Takes variable number of parameters.*
 
-- All parameters must be numeric type.
+**Examples**:
+
+- `AVG(1, 2)` *returns* `1.5`
+- `AVG(1, NULL)` *returns* `1`
+- `AVG(NULL, 2)` *returns* `1.5`
+- `AVG(1, 2, 3)` *returns* `2`
+
+Computes the average (mean) of a set inputs ignoring `NULL` values.
+
+- All parameters must be a numeric type.
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns `NULL`.
 
@@ -80,6 +102,17 @@ Given a point (X, Y), returns the Y co-ordinate of the center of hexagonal bin c
 
 **Syntax**: `COUNT(Value1, Value2, ...)` *Takes variable number of parameters.*
 
+**Examples**:
+
+- `COUNT(1, 2)` *returns* `2`
+- `COUNT(1, NULL)` *returns* `1`
+- `COUNT(NULL, 2)` *returns* `1`
+- `COUNT(1, 2, 3)` *returns* `3`
+- `COUNT('A', NULL, 1, 'B') *returns* `3`
+
+Counts the number of values which are not `NULL`.
+
+- Can be any combination of numeric or text types.
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns 0.
 
@@ -89,6 +122,13 @@ Given a point (X, Y), returns the Y co-ordinate of the center of hexagonal bin c
 
 **Syntax**: `SUM(Value1, Value2, ...)` *Takes variable number of parameters.*
 
-- All parameters must be numeric type
+- `SUM(1, 2)` *returns* `3`
+- `SUM(1, NULL)` *returns* `1`
+- `SUM(NULL, 2)` *returns* `2`
+- `SUM(1, 2, 3)` *returns* `6`
+
+Computes the total of a set inputs ignoring `NULL` values.
+
+- All parameters must be a numeric type
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns 0.
