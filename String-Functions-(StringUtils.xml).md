@@ -1,4 +1,4 @@
-This provides a few extension methods for working with strings within Alteryx.
+This provides a few extension methods for working with strings.
 All functions treat strings as Unicode so can used with all the string types.
 
 As Alteryx represents Dates, Times and DateTimes as strings they can also be used on those types.

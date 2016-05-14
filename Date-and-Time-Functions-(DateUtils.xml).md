@@ -234,8 +234,45 @@ Returns the first day of the year of `DateTime`.
 
 Returns the last day of the year of `DateTime`.
 
+## DateAdd ##
 
+**Syntax**: `DATEADD(Date, Interval, Units)`
 
-- `DateAdd`: Equivalent to [DateTimeAdd](http://downloads.alteryx.com/Alteryx8.6.2/WebHelp/Reference/DateTimeFunctions.htm) but returning a Date
-- `BusinessDays`: Number of weekdays between two dates
-- `IsLeapYear`: Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
+**Examples**:
+
+- `DATEADD('2010-12-31', 1, 'days')` *returns* '2011-01-31'
+- `DATEADD('2010-12-31 11:22:33', 1, 'days')` *returns* '2011-01-31'
+
+Equivalent to [DateTimeAdd](http://downloads.alteryx.com/Alteryx8.6.2/WebHelp/Reference/DateTimeFunctions.htm) but returning result as a Date.
+
+- Only the result is truncated to a Date value, input is passed straight through to `DateTimeAdd` function.
+
+## BusinessDays ##
+
+**Syntax**: `BUSINESSDAYS(StartDate, EndDate)`
+
+**Examples**:
+
+- `BUSINESSDAYS('2016-05-06','2016-05-13')` *returns* `6`
+- `BUSINESSDAYS('2016-05-07','2016-05-13')` *returns* `5`
+- `BUSINESSDAYS('2016-05-13','2016-05-13')` *returns* `1`
+- `BUSINESSDAYS('2016-05-14','2016-05-14')` *returns* `0`
+
+Number of weekdays (Monday - Friday) between two dates including both start and end.
+
+- If `StartDate` is after `EndDate`, returns `NULL`.
+
+## IsLeadYear ##
+
+**Syntax**: `ISLEAPYEAR(Year)`
+
+**Examples**:
+
+- `ISLEAPYEAR(2016)` *returns* `TRUE`
+- `ISLEAPYEAR(2010)` *returns* `FALSE`
+- `ISLEAPYEAR(1900)` *returns* `FALSE`
+- `ISLEAPYEAR(2000)` *returns* `TRUE`
+
+Is a year a leap year.
+
+- Function takes a year not a date as an input, use `IsLearYear(Year([Date])` for a Date input.

@@ -1,6 +1,6 @@
 ### [[MiscUtils|Miscellaneous-Functions-(MiscUtils.xml)]]
 
-General functions
+A few additional general methods for data preparation.
 
 - [IfNull](Miscellaneous-Functions-(MiscUtils.xml)#ifnull): If first value is null return second
 - [Coalesce](Miscellaneous-Functions-(MiscUtils.xml)#coalesce): Given list of values return first non null value
@@ -57,16 +57,13 @@ Some additional functions for working with Dates and to a certain extent Times.
 
 ### [[StringUtils|String-Functions-(StringUtils.xml)]]
 
-String manipulation
+A few extension methods for working with strings.
 
 - [LeftPart](String-Functions-(StringUtils.xml)#leftpart): Gets the text before the first instance of a separator
 - [RightPart](String-Functions-(StringUtils.xml)#rightpart): Gets the text after the first instance of a separator
 - [Split](String-Functions-(StringUtils.xml)#split): Splits a string into tokens and then returns the specified instance
 
 #### Retired Functions
-
-*Alteryx has incorporated these into the v10 code base so not needed there.
-If running in older versions un-comment the Xml*
 
 - [StartsWith](String-Functions-(StringUtils.xml)#startswith): Does a string start with another
 - [EndsWith](String-Functions-(StringUtils.xml)#endswith): Does a string end with another
