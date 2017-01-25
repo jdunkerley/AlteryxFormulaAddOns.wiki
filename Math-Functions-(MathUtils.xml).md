@@ -132,3 +132,59 @@ Computes the total of a set inputs ignoring `NULL` values.
 - All parameters must be a numeric type
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns 0.
+
+## DEG ##
+
+**Syntax**: `DEG(radians)`
+
+- `DEG(0)` *returns* `0`
+- `DEG(1)` *returns* `57.29577951`
+- `DEG(NULL())` *returns* `NULL`
+
+Converts from radians to degrees.
+
+## RAD ##
+
+**Syntax**: `RAD(degrees)`
+
+- `RAD(0)` *returns* `0`
+- `RAD(57.29577951)` *returns* `1`
+- `RAD(NULL())` *returns* `NULL`
+
+Converts from degrees to radians.
+
+## NORMDIST ##
+
+*C++ Function - NormDist*
+
+**Syntax**: `NORMDIST(X, Mean, StDev, Cumulative)`
+**Defaults:** *Mean* = 0, *StDev* = 1, *Cumulative* = false
+
+Computes either probability mass function or cumulative distribution function value of x on a Normal distribution with specified Mean and Standard Deviation.
+
+## NORMINV ##
+
+*C++ Function - NormInv*
+
+**Syntax**: `NORMINV(P, Mean, StDev)`
+**Defaults:** *Mean* = 0, *StDev* = 1
+
+Computes the inverse of cumulative distribution function value for a specified value of P on a Normal distribution with specified Mean and Standard Deviation.
+
+## LOGNORMDIST ##
+
+*C++ Function - LogNormDist*
+
+**Syntax**: `LOGNORMDIST(X, Mean, StDev, Cumulative)`
+**Defaults:** *Mean* = 0, *StDev* = 1, *Cumulative* = false
+
+Computes either probability mass function or cumulative distribution function value of x on a Log Normal distribution with specified Location and Scale.
+
+## LOGNORMINV ##
+
+*C++ Function - LogNormInv*
+
+**Syntax**: `LOGNORMINV(P, Mean, StDev)`
+**Defaults:** *Mean* = 0, *StDev* = 1
+
+Computes the inverse of cumulative distribution function value for a specified value of P on a Log Normal distribution with specified Location and Scale.

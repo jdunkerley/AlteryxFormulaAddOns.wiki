@@ -262,7 +262,7 @@ Number of weekdays (Monday - Friday) between two dates including both start and 
 
 - If `StartDate` is after `EndDate`, returns `NULL`.
 
-## IsLeadYear ##
+## IsLeapYear ##
 
 **Syntax**: `ISLEAPYEAR(Year)`
 

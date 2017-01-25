@@ -19,7 +19,7 @@ If the first parameter is `NULL`, returns the second parameter.
 
 - If both `Value` and `ValueIfNull` are `NULL`, returns `NULL`.
 
-## COALESCE ##
+## Coalesce ##
 
 *Added to `Specialized` category*
 
