@@ -16,6 +16,12 @@ Math based functions that I havent got a better home for!
 - [Avg](Math-Functions-(MathUtils.xml)#avg): Average of a list of values ignoring `NULL`
 - [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL`
 - [Sum](Math-Functions-(MathUtils.xml)#sum): Sum of a list of values ignoring `NULL`
+- [Deg](Math-Functions-(MathUtils.xml)#deg): Convert radians to degrees
+- [Rad](Math-Functions-(MathUtils.xml)#rad): Convert degrees to radians
+- [NormDist](Math-Functions-(MathUtils.xml)#normdist): Compute PDF or CDF on Normal distribution
+- [NormInv](Math-Functions-(MathUtils.xml)#norminv): Compute inverse CDF on Normal distribution
+- [LogNormDist](Math-Functions-(MathUtils.xml)#lognormdist): Compute PDF or CDF on Log Normal distribution
+- [LogNormInv](Math-Functions-(MathUtils.xml)#lognorminv): Compute inverse CDF on Log Normal distribution
 
 ### [[DateUtils|Date-and-Time-Functions-(DateUtils.xml)]]
 
