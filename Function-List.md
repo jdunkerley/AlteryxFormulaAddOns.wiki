@@ -10,8 +10,8 @@ A few additional general methods for data preparation.
 Math based functions that I havent got a better home for!
 
 - [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
-- [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
-- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
+- [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X, Y point and optional radius, get X coordinate of hexagonal bin's center
+- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X, Y point and optional radius, get Y coordinate of hexagonal bin's center 
 - [Rand_Triangular](Math-Functions-(MathUtils.xml)#rand_triangular): Given a uniform random number transform into a triangular distributed random
 - [Avg](Math-Functions-(MathUtils.xml)#avg): Average of a list of values ignoring `NULL`
 - [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL`
@@ -46,14 +46,14 @@ Some additional functions for working with Dates and to a certain extent Times.
 
 #### Period Start and End
 
-- [WeekStart](Date-and-Time-Functions-(DateUtils.xml)#weekstart): Get first Sunday before or equal to date
-- [WeekEnd](Date-and-Time-Functions-(DateUtils.xml)#weekend): Get first Saturday after or equal to date
-- [MonthStart](Date-and-Time-Functions-(DateUtils.xml)#monthstart): Get First Day of Month
-- [MonthEnd](Date-and-Time-Functions-(DateUtils.xml)#monthend): Get Last Day of Month
-- [QuarterStart](Date-and-Time-Functions-(DateUtils.xml)#quarterstart): Get First Day of Quarter
-- [QuarterEnd](Date-and-Time-Functions-(DateUtils.xml)#quarterend): Get Last Day of Quarter
-- [YearStart](Date-and-Time-Functions-(DateUtils.xml)#yearstart): Get First Day of Year
-- [YearEnd](Date-and-Time-Functions-(DateUtils.xml)#yearend): Get Last Day of Year
+- [WeekStart](Date-and-Time-Functions-(DateUtils.xml)#weekstart): Gets the first Sunday before or equal to date
+- [WeekEnd](Date-and-Time-Functions-(DateUtils.xml)#weekend): Gets the first Saturday after or equal to date
+- [MonthStart](Date-and-Time-Functions-(DateUtils.xml)#monthstart): Gets the first day of the month containing the date
+- [MonthEnd](Date-and-Time-Functions-(DateUtils.xml)#monthend): Gets the last day of month containing the date
+- [QuarterStart](Date-and-Time-Functions-(DateUtils.xml)#quarterstart): Gets the first day of the quarter containing the date
+- [QuarterEnd](Date-and-Time-Functions-(DateUtils.xml)#quarterend): Gets the last day of the quarter containing the date
+- [YearStart](Date-and-Time-Functions-(DateUtils.xml)#yearstart): Gets the first day of the year containing the date
+- [YearEnd](Date-and-Time-Functions-(DateUtils.xml)#yearend): Gets the last day of the year containing the date
 
 #### Other Date Functions
 
