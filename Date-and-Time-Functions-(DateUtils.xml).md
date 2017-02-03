@@ -87,7 +87,7 @@ Returns the day of the month as a number (1 - 31).
 
 **Examples**:
 
-- `MONTH('2010-12-31')` *returns* `1`
+- `MONTH('2010-12-31')` *returns* `12`
 - `MONTH('2010-12-31 11:22:33')` *returns* `12`
 
 Returns the month as a number (1 - 12).
