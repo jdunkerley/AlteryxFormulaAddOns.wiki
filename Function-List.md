@@ -1,3 +1,5 @@
+**as of version 1.3**
+
 ### [[MiscUtils|Miscellaneous-Functions-(MiscUtils.xml)]]
 
 A few additional general methods for data preparation.
