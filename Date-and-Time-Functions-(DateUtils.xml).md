@@ -70,6 +70,26 @@ Appends Midnight to a `Date` to create a `DateTime` value
 
 - Only sanity checking is on the length of the field past. If not 10 (a Date) or 19 (a DateTime), returns `NULL`.
 
+## DateFromMDY ##
+
+**Syntax**: `DATEFROMMDY(MDYString)`
+
+**Examples**:
+
+- `DATEFROMMDY('7/2/17')` *returns* `2017-02-07`
+
+Parse a string in Month Day Year format to a Date (copes without leading 0s and different separators)
+
+## DateFromDMY ##
+
+**Syntax**: `DATEFROMDMY(DMYString)`
+
+**Examples**:
+
+- `DATEFROMDMY('7/2/17')` *returns* `2017-07-02`
+
+Parse a string in Day Month Year format to a Date (copes without leading 0s and different separators)
+
 ## Day ##
 
 **Syntax**: `DAY(DateTime)`
