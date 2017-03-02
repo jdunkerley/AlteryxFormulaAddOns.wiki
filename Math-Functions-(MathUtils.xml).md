@@ -87,7 +87,7 @@ Given a probability, `P`, convert into the value on a Triagular distribution wit
 
 - `AVG(1, 2)` *returns* `1.5`
 - `AVG(1, NULL)` *returns* `1`
-- `AVG(NULL, 2)` *returns* `1.5`
+- `AVG(NULL, 2)` *returns* `2`
 - `AVG(1, 2, 3)` *returns* `2`
 
 Computes the average (mean) of a set inputs ignoring `NULL` values.

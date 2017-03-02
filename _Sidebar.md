@@ -1,6 +1,7 @@
 **[[Home|Home]]**
 
 - [[Installation|Installation]]
+- [[Release Notes|Release-Notes]]
 - [[Function List|Function-List]]
   - [[Miscellaneous Functions|Miscellaneous-Functions-(MiscUtils.xml)]]
   - [[Math Functions|Math-Functions-(MathUtils.xml)]]

@@ -1,0 +1,74 @@
+## Version 1.3
+
+- *Bug*: Use relative paths in test scripts
+- *Bug*: Correction to documentation for Month
+- *Bug*: Improved documentation for installation
+- *Bug*: Correction to documentation for Avg
+- Added DateFromDMY and DateFromMDY functions
+- New CreateRelease script
+- Overhaul of the Install script
+- Enhanced Unit Test workflow with support for Non-Happy Path tests
+- New ReportError function allowing return of error messages
+
+## Version 1.2 (25 Jan 2017)
+
+Alteryx Abacus with Normal and LogNormal distributions, based off the Boost C++ library
+
+- Added Deg and Rad functions (degrees and radians)
+- Added NormDist function
+- Added NormInv function
+- Added LogNormDist and LogNormInv functions
+
+## Version 1.1.1 (10 Aug 2016)
+
+Bug Fix Release
+
+- Added Uninstall Script
+- Add FirstAddIn.xml from Blog
+- Change to Static Linking for C++
+
+## Version 1.1 (14 May 2016)
+
+Full set of unit tests for all the functions.
+Wiki now contains a function reference for all the functions.
+
+- Moved HexBin functions in C++
+- Added Split function in C++
+- Added Weekday function
+- Added MakeTime and MakeDateTime functions
+- Added ToDate, ToTime and ToDateTime functions
+- Added C++ based functions AVG, COUNT, SUM
+- Improved Install.bat to pick up all xml and dll files
+- RightPart returns whole string if separator not found
+- *Bug*: LEFTPART and RIGHTPART missing bracket
+- *Bug*: RIGHTPART return whole string if delimiter not found
+- *Bug*: MODULO deal with NULL or 0 for divisor
+
+## Version 1.0 (13 Apr 2016)
+
+First C++ based function and fixed install script
+
+- Added WeekStart and WeekEnd functions
+- Added IsLeapYear function
+- Added OrdinalDay function
+- Added RunUnitTests workflow for testing functions
+- Added Rand_Triangular function (based off question in Alteryx community)
+- Added IfNull function
+- Added LeftPart and RightPart string splitting functions
+- Added first C++ function - Coallesce
+- *Bug*: Fixed install script based on issues found when trying to install on another PC
+- Disabled StartsWith, EndsWith, Contains functions as built into version 10
+
+## Version 0.1 (3 Jan 2016)
+
+Functional Xml-based Formula Add In
+
+- String functions StartsWith, EndsWith and Contains
+- HexBin functions reproducing Tableau's: HexBinX, HexBinY
+- General Modulo function
+- Various basic date functions:
+  - Day, Month and Year
+  - MonthStart and MonthEnd
+  - QuarterStart and QuarterEnd
+  - YearStart and YearEnd
+- Experimental Business Days Function
