@@ -1,4 +1,4 @@
-## Version 1.3
+## Version 1.3 (Planned for March 2017)
 
 - *Bug*: Use relative paths in test scripts
 - *Bug*: Correction to documentation for Month
@@ -9,6 +9,7 @@
 - Overhaul of the Install script
 - Enhanced Unit Test workflow with support for Non-Happy Path tests
 - New ReportError function allowing return of error messages
+- Added Version function to get Engine version as a number
 
 ## Version 1.2 (25 Jan 2017)
 
