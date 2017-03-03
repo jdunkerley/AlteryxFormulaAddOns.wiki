@@ -4,6 +4,18 @@ Each function listed below states the category it is added to.
 
 **Unit tests for all these functions in [MiscUtils.Test](https://github.com/jdunkerley/AlteryxFormulaAddOns/tree/master/MiscUtils.Test) folder.**
 
+## Version ##
+
+*Added to `Specialized` category*
+
+**Syntax**: `VERSION()`
+
+**Examples**:
+
+- `Version()` *returns* `11.0` (assuming running in 11.0!)
+
+Gets the Major and Minor version numbers of the Engine as a number.
+
 ## IfNull ##
 
 *Added to `Specialized` category*

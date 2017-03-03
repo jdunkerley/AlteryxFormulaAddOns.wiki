@@ -10,6 +10,7 @@
 - Enhanced Unit Test workflow with support for Non-Happy Path tests
 - New ReportError function allowing return of error messages
 - Added Version function to get Engine version as a number
+- Added ToRoman and FromRoman functions for converstion to and from Roman numerals
 
 ## Version 1.2 (25 Jan 2017)
 
