@@ -13,8 +13,9 @@ Each function listed below states the category it is added to.
 **Examples**:
 
 - `Version()` *returns* `11.0` (assuming running in 11.0!)
+- `Version(3, )` *returns the Build and Revision number*
 
-Gets the Major and Minor version numbers of the Engine as a number.
+Gets the Major and Minor version numbers of the Engine as a number. Other parts of the version can be specified by passing arguments to the function. 
 
 ## IfNull ##
 
