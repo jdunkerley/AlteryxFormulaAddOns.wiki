@@ -1,16 +1,31 @@
-## Version 1.3 (Planned for March 2017)
+## Version 1.3 (Planned for July 2017)
 
 - *Bug*: Use relative paths in test scripts
 - *Bug*: Correction to documentation for Month
 - *Bug*: Improved documentation for installation
 - *Bug*: Correction to documentation for Avg
+
+New functions:
+
 - Added DateFromDMY and DateFromMDY functions
-- New CreateRelease script
-- Overhaul of the Install script
-- Enhanced Unit Test workflow with support for Non-Happy Path tests
 - New ReportError function allowing return of error messages
 - Added Version function to get Engine version as a number
-- Added ToRoman and FromRoman functions for converstion to and from Roman numerals
+- Added ToRoman and FromRoman functions for converstion to and from Roman numerals (with thanks to Ken Black for the idea)
+- *ToDo:* Add TimeFromAMPM function
+- *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
+- *ToDo:* Add FindStringLast function finding last index of a target
+- *ToDo:* Add char shift function (based on John Schneider's work)
+- *ToDo:* Create AddWeekDays function
+- *ToDo:* Optional parameters in MakeDate (month, day), MakeTime (minute, second) and MakeDateTime (all) (with thanks to Sean Adams for the idea)
+- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea)
+
+Other changes:
+
+- New CreateRelease script
+- Overhaul of the Install scripts
+- Enhanced Unit Test workflow with support for Non-Happy Path tests
+- Overhaul of the C++ code **Please note static functions changed, but Alteryx functions unchanged**
+- *ToDo:* Retire the JDFormulaAddIn file name, repalce with AlteryxAbacus.dll
 
 ## Version 1.2 (25 Jan 2017)
 
