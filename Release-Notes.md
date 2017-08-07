@@ -1,4 +1,13 @@
-## Version 1.3 (Planned for July 2017)
+## Version 1.4 (Planned)
+
+- *ToDo:* Add TimeFromAMPM function
+- *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
+- *ToDo:* Add FindStringLast function finding last index of a target
+- *ToDo:* Add char shift function (based on John Schneider's work)
+- *ToDo:* Create AddWeekDays function
+- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea)
+
+## Version 1.3 (August 2017)
 
 - *Bug*: Use relative paths in test scripts
 - *Bug*: Correction to documentation for Month
@@ -11,13 +20,9 @@ New functions:
 - New ReportError function allowing return of error messages
 - Added Version function to get Engine version as a number
 - Added ToRoman and FromRoman functions for converstion to and from Roman numerals (with thanks to Ken Black for the idea)
-- *ToDo:* Add TimeFromAMPM function
-- *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
-- *ToDo:* Add FindStringLast function finding last index of a target
-- *ToDo:* Add char shift function (based on John Schneider's work)
-- *ToDo:* Create AddWeekDays function
-- *ToDo:* Optional parameters in MakeDate (month, day), MakeTime (minute, second) and MakeDateTime (all) (with thanks to Sean Adams for the idea)
-- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea)
+- Optional parameters in MakeDate (month, day), MakeTime (minute, second) and MakeDateTime (all) (with thanks to Sean Adams for the idea)
+- Added TInv and TDist functions for computing 2 tail Student T distribution values
+- Added ChiInv and ChiDist functions for computing values from the Chi Square distribution
 
 Other changes:
 
@@ -25,7 +30,7 @@ Other changes:
 - Overhaul of the Install scripts
 - Enhanced Unit Test workflow with support for Non-Happy Path tests
 - Overhaul of the C++ code **Please note static functions changed, but Alteryx functions unchanged**
-- *ToDo:* Retire the JDFormulaAddIn file name, repalce with AlteryxAbacus.dll
+- Retire the JDFormulaAddIn file name, repalce with AlteryxAbacus.dll
 
 ## Version 1.2 (25 Jan 2017)
 

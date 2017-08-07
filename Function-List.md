@@ -11,7 +11,7 @@ Math based functions that I havent got a better home for!
 
 - [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
 - [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X, Y point and optional radius, get X coordinate of hexagonal bin's center
-- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X, Y point and optional radius, get Y coordinate of hexagonal bin's center 
+- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X, Y point and optional radius, get Y coordinate of hexagonal bin's center
 - [Rand_Triangular](Math-Functions-(MathUtils.xml)#rand_triangular): Given a uniform random number transform into a triangular distributed random
 - [Avg](Math-Functions-(MathUtils.xml)#avg): Average of a list of values ignoring `NULL`
 - [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL`
@@ -22,6 +22,10 @@ Math based functions that I havent got a better home for!
 - [NormInv](Math-Functions-(MathUtils.xml)#norminv): Compute inverse CDF on Normal distribution
 - [LogNormDist](Math-Functions-(MathUtils.xml)#lognormdist): Compute PDF or CDF on Log Normal distribution
 - [LogNormInv](Math-Functions-(MathUtils.xml)#lognorminv): Compute inverse CDF on Log Normal distribution
+- [TDist](Math-Functions-(MathUtils.xml)#tdist): Compute two-tailed probability on a Student T distribution
+- [TInv](Math-Functions-(MathUtils.xml)#tinv): Compute inverse CDF on Normal distribution
+- [ChiDist](Math-Functions-(MathUtils.xml)#chidist): Compute PDF or CDF on Log Normal distribution
+- [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Log Normal distribution
 
 ### [[DateUtils|Date-and-Time-Functions-(DateUtils.xml)]]
 

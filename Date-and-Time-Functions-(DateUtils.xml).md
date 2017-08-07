@@ -6,17 +6,21 @@ This provides some additional functions for working with Dates and to a certain 
 
 ## MakeDate ##
 
+*C++ Function - MakeDate*
+
 **Syntax**: `MAKEDATE(Year, Month, Day)`
 
 **Examples**:
 
 - `MAKEDATE(2010, 1, 2)` *returns* `'2010-01-02'`
 
-Creates a date from numerical inputs of `Year`, `Month` and `Day`.
+Creates a date from numerical inputs of `Year`, `Month` and `Day`. Month and Day are optional inputs defaulting to 1.
 
-- *Please note no sanity checking of the numerical inputs.*
+- *As of version 1.3, this checks the validity of the inputs and will warn if invalid. Due to limitations with the parse 0,0,0 is a valid input returning NULL.*
 
 ## MakeTime ##
+
+*C++ Function - MakeTime*
 
 *Added to `Time` category*
 
@@ -26,11 +30,13 @@ Creates a date from numerical inputs of `Year`, `Month` and `Day`.
 
 - `MAKETIME(12, 34, 56)` *returns* `'12:34:56'`
 
-Creates a time from numerical inputs of `Hour`, `Minute` and `Second`.
+Creates a time from numerical inputs of `Hour`, `Minute` and `Second`. All arguments are optional, defaulting to 0.
 
-- *Please note no sanity checking of the numerical inputs.*
+- *As of version 1.3, this checks the validity of the inputs and will warn if invalid.*
 
 ## MakeDateTime ##
+
+*C++ Function - MakeDateTime*
 
 *Added to `DateTime` category*
 
@@ -40,9 +46,9 @@ Creates a time from numerical inputs of `Hour`, `Minute` and `Second`.
 
 - `MAKEDATETIME(2010, 1, 2, 12, 34, 56)` *returns* `'2010-01-02 12:34:56'`
 
-Creates a date and time from numerical inputs of `Year`, `Month`, `Day`, `Hour`, `Minute` and `Second`.
+Creates a date and time from numerical inputs of `Year`, `Month`, `Day`, `Hour`, `Minute` and `Second`. All arguments except *Year* ae optional.
 
-- *Please note no sanity checking of the numerical inputs.*
+- *As of version 1.3, this checks the validity of the inputs and will warn if invalid.*
 
 ## ToDate ##
 
