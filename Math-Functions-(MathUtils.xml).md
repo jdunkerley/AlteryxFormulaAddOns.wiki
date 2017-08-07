@@ -188,3 +188,35 @@ Computes either probability mass function or cumulative distribution function va
 **Defaults:** *Mean* = 0, *StDev* = 1
 
 Computes the inverse of cumulative distribution function value for a specified value of P on a Log Normal distribution with specified Location and Scale.
+
+## TDIST ##
+
+*C++ Function - TDist*
+
+**Syntax**: `TDIST(X, DegreesOfFreedom)`
+
+Computes the two-tailed probability on a student T distribution with specified degrees of freedon for a value of x.
+
+## TINV ##
+
+*C++ Function - TInv*
+
+**Syntax**: `TINV(P, DegreesOfFreedom)`
+
+Computes the inverse of cumulative distribution function value for a specified value of P on the two tailed student T distribution with specified degrees of freedom.
+
+## CHIDIST ##
+
+*C++ Function - ChiDist*
+
+**Syntax**: `CHIDIST(X, DegreesOfFreedom)`
+
+Computes the right-tailed probability on a Chi-Squared distribution with specified degrees of freedon for a value of x.
+
+## CHIINV ##
+
+*C++ Function - ChiInv*
+
+**Syntax**: `CHIINV(P, DegreesOfFreedom)`
+
+Computes the inverse of the right-tailed probability for a specified value of P on the Chi-Squared distribution with specified degrees of freedom.

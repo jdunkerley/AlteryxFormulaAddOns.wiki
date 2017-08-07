@@ -1,4 +1,4 @@
-## Version 1.4 (Planned)
+## Version 1.4 (Planned - For Inspire Europe 2017)
 
 - *ToDo:* Add TimeFromAMPM function
 - *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
@@ -7,7 +7,7 @@
 - *ToDo:* Create AddWeekDays function
 - *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea)
 
-## Version 1.3 (August 2017)
+## Version 1.3 (7 Aug 2017)
 
 - *Bug*: Use relative paths in test scripts
 - *Bug*: Correction to documentation for Month

@@ -111,3 +111,23 @@ Returns `TRUE` if `Text` ends with `Target`.
 - If both `Text` and `Target` are `NULL`, returns true.
 - If `Text` is `NULL` and `Target` is not, then the function will return false.
 - If `Target` is `NULL` or an empty string, and `Text` is not, returns true.
+
+## ToRoman ##
+
+**Syntax**: `TOROMAN(Value)`
+
+**Examples**:
+
+- `TOROMAN(10)` *returns* `X`
+
+Returns the Roman Numeral representation of a number. Valid inputs from 1 to 5000.
+
+## FromRoman ##
+
+**Syntax**: `FROMROMAN(RomanNumerals)`
+
+**Examples**:
+
+- `TOROMAN('X')` *returns* `10`
+
+Returns numeric value of a the Roman Numeral. Only tested to 5000, but should cope with a longer list of Ms!

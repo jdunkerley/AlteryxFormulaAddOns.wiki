@@ -9,6 +9,7 @@ This provides some additional functions for working with Dates and to a certain 
 *C++ Function - MakeDate*
 
 **Syntax**: `MAKEDATE(Year, Month, Day)`
+**Defaults**: *Month* = 1, *Day* = 1
 
 **Examples**:
 
@@ -16,7 +17,7 @@ This provides some additional functions for working with Dates and to a certain 
 
 Creates a date from numerical inputs of `Year`, `Month` and `Day`. Month and Day are optional inputs defaulting to 1.
 
-- *As of version 1.3, this checks the validity of the inputs and will warn if invalid. Due to limitations with the parse 0,0,0 is a valid input returning NULL.*
+- *As of version 1.3, this checks the validity of the inputs and will warn if invalid. Please note that 0, 0, 0 is a valid input (i.e. no warning message) returning NULL.*
 
 ## MakeTime ##
 
@@ -25,6 +26,7 @@ Creates a date from numerical inputs of `Year`, `Month` and `Day`. Month and Day
 *Added to `Time` category*
 
 **Syntax**: `MAKETIME(Hour, Minute, Second)`
+**Defaults**: *Hour* = 0, *Minute* = 0, *Second* = 0
 
 **Examples**:
 
@@ -41,6 +43,7 @@ Creates a time from numerical inputs of `Hour`, `Minute` and `Second`. All argum
 *Added to `DateTime` category*
 
 **Syntax**: `MAKEDATETIME(Year, Month, Day, Hour, Minute, Second)`
+**Defaults**: *Month* = 1, *Day* = 1, *Hour* = 0, *Minute* = 0, *Second* = 0
 
 **Examples**:
 
