@@ -26,6 +26,7 @@ New functions:
 
 Other changes:
 
+- New Windows 7 batch file installer and uninstaller
 - New CreateRelease script
 - Overhaul of the Install scripts
 - Enhanced Unit Test workflow with support for Non-Happy Path tests
