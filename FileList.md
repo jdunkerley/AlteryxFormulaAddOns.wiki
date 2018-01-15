@@ -1,0 +1,7 @@
+- RuntimeData\FormulaAddIn\Random.xml
+- RuntimeData\FormulaAddIn\MathUtils.xml
+- RuntimeData\FormulaAddIn\MiscUtils.xml
+- RuntimeData\FormulaAddIn\StringUtils.xml
+- RuntimeData\FormulaAddIn\DateUtils.xml
+- RuntimeData\FormulaAddIn\JDFormulaAddIn.dll
+- RuntimeData\FormulaAddIn\AlteryxAbacus.dll
