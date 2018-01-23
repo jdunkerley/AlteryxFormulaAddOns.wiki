@@ -128,6 +128,6 @@ Returns the Roman Numeral representation of a number. Valid inputs from 1 to 500
 
 **Examples**:
 
-- `TOROMAN('X')` *returns* `10`
+- `FROMROMAN('X')` *returns* `10`
 
 Returns numeric value of a the Roman Numeral. Only tested to 5000, but should cope with a longer list of Ms!

@@ -195,7 +195,7 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 **Syntax**: `TDIST(X, DegreesOfFreedom)`
 
-Computes the two-tailed probability on a student T distribution with specified degrees of freedon for a value of x.
+Computes the two-tailed probability on a student T distribution with specified degrees of freedom for a value of x.
 
 ## TINV ##
 
@@ -211,7 +211,7 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 **Syntax**: `CHIDIST(X, DegreesOfFreedom)`
 
-Computes the right-tailed probability on a Chi-Squared distribution with specified degrees of freedon for a value of x.
+Computes the right-tailed probability on a Chi-Squared distribution with specified degrees of freedom for a value of x.
 
 ## CHIINV ##
 
