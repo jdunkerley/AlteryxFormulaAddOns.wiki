@@ -87,3 +87,104 @@ One small trick is done on this to allow for the user selecting not to install a
 
 The first part of the process creates a list of files that it wants to uninstall and then uses this to create a set of batch file commands.
 
+![Uninstall Script](assets/analytic-app-installer/uninstall-list.jpg)
+
+In order, to externalise the list of files from the workflow I chose to create a page within the [Wiki section](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/) of the [Abacus GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/) project - [https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList). This is a nicely formatted webpage but I would like to access the raw MarkDown behind it, and of course GitHub obliges. The raw wiki page is available from [https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md](https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md). In this file is just a list of file name proceeded by a `-`. This can be tokenised using a Regex tool to produce:
+
+![Uninstall Files](assets/analytic-app-installer/uninstall-files.jpg)
+
+After this it is a case of combining with the paths to the request Alteryx install locations. There is a function `FileAddPaths` which you can use to combine folder and file paths into one. Then using a filter tool with the `FileExists` function we can produce a list of files to remove:
+
+```none
+FileExists(FileAddPaths([InstallDir], [FileName]))
+AND
+!IsNull(Mode)
+```
+
+Finally, convert the full filenames into a `DEL` command using a formula tool:
+
+```none
+'DEL "' + FileAddPaths([InstallDir],[FileName]) + '"'
+```
+
+The output of this section looks like:
+
+![Uninstall Commands](assets/analytic-app-installer/uninstall-commands.jpg)
+
+I kept the User or Admin for each line as later will use the presence of any 'Admin' rows to determine if it is necessary to promote to administrator.
+
+### Enabling and Disabling Sections
+
+So far all parts of the workflow will always run. The next part for installing is only needed to be run if the version selected is not 'Uninstall'.
+
+![Conditional Sections](assets/analytic-app-installer/conditional-sections.jpg)
+
+In order to make this work I needed to do this in two different ways. 
+
+- Disabling a container
+- Detouring the workflow
+
+In my initial testing I hoped to just use disabling containers but found it caused issues with the union later in the process which would no longer receive any input. 
+
+First step for both of the above methods is convert the output of the DropDown box from a field name to a boolean (True if equal to 'Uninstall'). This is done using a [Condition tool](https://help.alteryx.com/11.7/Condition.htm) which will return either true or false. After this an [Action tool](https://help.alteryx.com/11.7/Action.htm) is needed to either disable the container or detour the workflow. The configuration for both is shown below:
+
+![Action Tool Configuration](assets/analytic-app-installer/action-configuration.jpg)
+
+### Downloading and Extracting the Files
+
+![Download](assets/analytic-app-installer/downloader.jpg)
+
+The first part of this section just download from the `assets_url`. This contains a JSON structure of all the files associated for a release:
+
+```json
+[
+  {
+    "url": "https://api.github.com/repos/jdunkerley/AlteryxFormulaAddOns/releases/assets/4523063",
+    "id": 4523063,
+    "name": "AlteryxAbacus.v1.3.0.0.Tests.zip",
+    "label": null,
+    "uploader": {
+      "login": "jdunkerley",...
+    },
+    "content_type": "application/x-zip-compressed",
+    "state": "uploaded",
+    "size": 2477226,
+    "download_count": 27,
+    "created_at": "2017-08-07T22:00:58Z",
+    "updated_at": "2017-08-07T22:01:12Z",
+    "browser_download_url": "https://github.com/jdunkerley/AlteryxFormulaAddOns/releases/download/v1.3/AlteryxAbacus.v1.3.0.0.Tests.zip"
+  },
+  ...
+```
+
+The specific fields I am interested in ar the `name` and the `browser_download_url`. The usual JSON Parse, Regex and Cross-Tab can easily transform this into:
+
+![Download](assets/analytic-app-installer/asset-list.jpg)
+
+If this section is detoured then a single record file list is produced with an empty name and url.
+
+Either way, this list of files is then fed into the installer section of the workflow:
+
+![Installer Flow](assets/analytic-app-installer/installer-flow.jpg)
+
+If not detoured (again controlled by the condition) then this will download the release zip and save it in the workflow's temp directory. It will then run powershell to extract the zip file, and scan the files produced:
+
+```powershell
+DEL Install -Force; 
+GCI Install.zip | Expand-Archive -DestinationPath Install; 
+ls Install | Set-Content files.txt
+```
+
+*This is a limitation of the current version that it depends on the Expand-Archive cmdlet. I plan to use [7-zip](http://7-zip.org/) but haven't had time to integrate that yet.*
+
+Picking just the xml and dll files out the process then follows the same approach as the Uninstaller converting this into a set of batch commands:
+
+![Installer Commands](assets/analytic-app-installer/install-commands.jpg)
+
+### Executing the Commands
+
+So far, we have got the process to produce a set of commands which will delete existing files and install the new version. The next stage is to actually execute them:
+
+![Run the commands](assets/analytic-app-installer/execution.jpg)
+
+
