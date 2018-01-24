@@ -1,6 +1,6 @@
 # In Search of Performance ...
 
-As I work towards the release of version 1.3 of the [Alteryx Omnibus add ins](https://github.com/jdunkerley/AlteryxFormulaAddOns), I've started to experiment with different ways to do some very basic functions to try and understand performance implications of the various ways to implement functions, and then it descended into a train ride obsession. Anybody who has fallen for the Alteryx platform, will generally have discovered how efficient and fast it is. One of my goals when writing the add ins for it, is to make them as performant as possible.
+As I work towards the release of version 1.3 of the [Alteryx Omnibus add ins](https://github.com/jdunkerley/AlteryxFormulaAddOns), I've started to experiment with different ways to do some very basic functions to try and understand performance implications of the various ways to implement functions, and then it descended into a train (or tram) ride obsession. Anybody who has fallen for the Alteryx platform, will generally have discovered how efficient and fast it is. One of my goals when writing the add ins for it, is to make them as performant as possible.
 
 Functions in the Alteryx formula system can be written in three ways:
 

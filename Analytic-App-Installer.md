@@ -28,7 +28,7 @@ The goal for analytic app takes this process a little further:
 - Only elevate to Administrator if needed
 - List of files to be uninstalled controlled from GitHub (so no new workflow if new file added)
 
-In addition for compatibility reasons I want to minimise the use of PowerShell and keep as much as possible within Alteryx. The current version only uses PowerShell to elevate to administrator at the end.
+In addition for compatibility reasons I want to minimise the use of PowerShell and keep as much as possible within Alteryx. The current version only uses PowerShell to elevate to administrator at the end and to expand the zip file. I plan to do another version which will download 7zip's executable and use that to expand the zip.
 
 ### Getting Version List
 
@@ -82,3 +82,8 @@ Using a formula tool, Alteryx can read the value from the registry using the [Re
 ![Getting Install Paths](assets/analytic-app-installer/listbox.jpg)
 
 One small trick is done on this to allow for the user selecting not to install anywhere. An extra `Temp` column is added. In this case, the analytic app will download the release and just display the function manual. 
+
+### Creating the Uninstall script
+
+The first part of the process creates a list of files that it wants to uninstall and then uses this to create a set of batch file commands.
+
