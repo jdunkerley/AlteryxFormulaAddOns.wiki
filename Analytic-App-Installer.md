@@ -6,7 +6,7 @@ This started out as a fun experiment to see if it was possible to replace the cu
 
 The final installer is available either from [DropBox](https://www.dropbox.com/s/k1mxuil6a3iavgr/Installer.yxwz?dl=0) or [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/Installer.yxwz) (right click on Raw and Save Link As... to download from here).
 
-*The new installer has currently only been tested on Windows 10 in v11.7 of Alteryx.*
+*The new installer has currently only been tested on Windows 10 in v11.7 of Alteryx. It needs the Expand-Archive PowerShell cmdlet which is only available in recent versions of Windows.*
 
 ### Goals
 
@@ -21,20 +21,20 @@ The batch file version is exactly the same but written as a batch file. In addit
 
 The goal for analytic app takes this process a little further:
 
-- Single Analytic App to install / uninstall current and previous versions
-- Obtain release versions from GitHub
-- Automatic download of release zip
-- Download and view of PDF manual
+- Single Analytic App to install / uninstall any released versions
+- Obtain release list from GitHub
+- Automatic download of zip file
+- Download and view of PDF function manual
 - Only elevate to Administrator if needed
 - List of files to be uninstalled controlled from GitHub (so no new workflow if new file added)
 
-In addition for compatibility reasons I want to minimise the use of PowerShell and keep as much as possible within Alteryx. The current version only uses PowerShell to elevate to administrator at the end and to expand the zip file. I plan to do another version which will download 7zip's executable and use that to expand the zip.
+In addition for compatibility reasons I want to minimise the use of PowerShell and keep as much as possible within Alteryx. The current version only uses PowerShell to elevate to administrator at the end and to expand the zip file. I plan to do another version which will download an executable to extract the zip but that will be for a later iteration.
 
 ### Getting Version List
 
 ![Workflow to download the release list](assets/analytic-app-installer/getting-release-list.jpg)
 
-GitHub has a REST API for accessing the [list of releases](https://developer.github.com/v3/repos/releases/). This will return a list of releases in JSON format:
+GitHub has a REST API for accessing the [list of releases](https://developer.github.com/v3/repos/releases/). This will return a list of releases in JSON format. The example below shows the structure for the Abacus addins:
 
 ```json
 [
@@ -60,7 +60,7 @@ GitHub has a REST API for accessing the [list of releases](https://developer.git
 ]
 ```
 
-The workflow downloads the list of releases for [the Abacus addins](https://api.github.com/repos/jdunkerley/AlteryxFormulaAddOns/releases) and then parses out the `name`, `tag_name` and `url` out of the JSON for each release. Using a standard Alteryx macro trick it then cross-tabs these so that the `tag_name` becomes a column header. 
+The workflow downloads the list of releases for [the Abacus addins](https://api.github.com/repos/jdunkerley/AlteryxFormulaAddOns/releases) and then parses out the `name`, `tag_name` and `url` out of the JSON for each release. Using a standard Alteryx macro trick it then cross-tabs these so that the `tag_name` and `name` becomes a column header. 
 
 ![Versions](assets/analytic-app-installer/version-table.jpg)
 
@@ -72,7 +72,7 @@ This can then be fed into a drop-down interface tool allowing the user to pick t
 
 ![Getting Install Paths](assets/analytic-app-installer/getting-install-paths.jpg)
 
-The next section of the workflow needs to find the installation location of Alteryx. Steeling from the techniques used in the PowerShell version, this can be read from the registry:
+The next section of the workflow needs to find the installation location of Alteryx. Steeling from the techniques used in the old PowerShell version, this can be read from the registry:
 
 - **Admin Install**: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\SRC\Alteryx`
 - **User Install**: `HKEY_CURRENT_USER\SOFTWARE\SRC\Alteryx`
@@ -89,7 +89,7 @@ The first part of the process creates a list of files that it wants to uninstall
 
 ![Uninstall Script](assets/analytic-app-installer/uninstall-list.jpg)
 
-In order, to externalise the list of files from the workflow I chose to create a page within the [Wiki section](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/) of the [Abacus GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/) project - [https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList). This is a nicely formatted webpage but I would like to access the raw MarkDown behind it, and of course GitHub obliges. The raw wiki page is available from [https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md](https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md). In this file is just a list of file name proceeded by a `-`. This can be tokenised using a Regex tool to produce:
+In order, to externalise the list of files from the workflow I chose to create a page within the [Wiki section](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/) of the [Abacus GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/) project - [https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/FileList). This is a formatted webpage but I would like to access the raw MarkDown behind it, and of course GitHub obliges. The raw wiki page is available from [https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md](https://raw.githubusercontent.com/wiki/jdunkerley/AlteryxFormulaAddOns/FileList.md). In this file is just a list of file name proceeded by a `-`. This can be tokenised using a Regex tool to produce:
 
 ![Uninstall Files](assets/analytic-app-installer/uninstall-files.jpg)
 
@@ -124,7 +124,7 @@ In order to make this work I needed to do this in two different ways.
 - Disabling a container
 - Detouring the workflow
 
-In my initial testing I hoped to just use disabling containers but found it caused issues with the union later in the process which would no longer receive any input. 
+In my initial testing I hoped to just use disabling containers but found it caused issues with the union tool later in the process which would no longer receive any input from that section.
 
 First step for both of the above methods is convert the output of the DropDown box from a field name to a boolean (True if equal to 'Uninstall'). This is done using a [Condition tool](https://help.alteryx.com/11.7/Condition.htm) which will return either true or false. After this an [Action tool](https://help.alteryx.com/11.7/Action.htm) is needed to either disable the container or detour the workflow. The configuration for both is shown below:
 
@@ -134,7 +134,7 @@ First step for both of the above methods is convert the output of the DropDown b
 
 ![Download](assets/analytic-app-installer/downloader.jpg)
 
-The first part of this section just download from the `assets_url`. This contains a JSON structure of all the files associated for a release:
+The first part of this section just downloads from the `assets_url` for the selected release. This contains a JSON structure of all the files associated for a release:
 
 ```json
 [
@@ -157,13 +157,13 @@ The first part of this section just download from the `assets_url`. This contain
   ...
 ```
 
-The specific fields I am interested in ar the `name` and the `browser_download_url`. The usual JSON Parse, Regex and Cross-Tab can easily transform this into:
+The specific fields I am interested in ar the `name` and the `browser_download_url`. The usual JSON Parse, Regex and Cross-Tab can easily transform this JSON structure into a table:
 
 ![Download](assets/analytic-app-installer/asset-list.jpg)
 
-If this section is detoured then a single record file list is produced with an empty name and url.
+If this section is detoured (due to it being in Uninstall mode) then a single record file list is produced with an empty name and url but with same set of columns and types.
 
-Either way, this list of files is then fed into the installer section of the workflow:
+After either route, this list of files is then fed into the installer section of the workflow:
 
 ![Installer Flow](assets/analytic-app-installer/installer-flow.jpg)
 
