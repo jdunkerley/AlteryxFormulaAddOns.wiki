@@ -8,7 +8,7 @@ The final installer is available either from [DropBox](https://www.dropbox.com/s
 
 *The new installer has currently only been tested on Windows 10 in v11.7 of Alteryx. It needs the Expand-Archive PowerShell cmdlet which is only available in recent versions of Windows.*
 
-### Goals
+## Goals
 
 Currently the PowerShell installer does the following:
 
@@ -29,6 +29,10 @@ The goal for analytic app takes this process a little further:
 - List of files to be uninstalled controlled from GitHub (so no new workflow if new file added)
 
 In addition for compatibility reasons I want to minimise the use of PowerShell and keep as much as possible within Alteryx. The current version only uses PowerShell to elevate to administrator at the end and to expand the zip file. I plan to do another version which will download an executable to extract the zip but that will be for a later iteration.
+
+## The Workflow
+
+The next sections look through all the parts of the workflow used to install the addins:
 
 ### Getting Version List
 
@@ -167,7 +171,11 @@ After either route, this list of files is then fed into the installer section of
 
 ![Installer Flow](assets/analytic-app-installer/installer-flow.jpg)
 
-If not detoured (again controlled by the condition) then this will download the release zip and save it in the workflow's temp directory. It will then run powershell to extract the zip file, and scan the files produced:
+If not detoured (again controlled by the condition) then this will download the release zip and save it in the workflow's temp directory. It will then run powershell to extract the zip file, and scan the files produced. The configuration of the command tool looks like:
+
+![Installer Command Tool](assets/analytic-app-installer/command-tool.jpg)
+
+The Write Source is just to a temporary csv file which is no used by the process. As the Download tool was configured to save the zip file as `Install.zip`, the powershell commands are:
 
 ```powershell
 DEL Install -Force; 
@@ -177,7 +185,7 @@ ls Install | Set-Content files.txt
 
 *This is a limitation of the current version that it depends on the Expand-Archive cmdlet. I plan to use [7-zip](http://7-zip.org/) but haven't had time to integrate that yet.*
 
-Picking just the xml and dll files out the process then follows the same approach as the Uninstaller converting this into a set of batch commands:
+The last command lists all the contents of the zip and writes this into a file called `files.txt`. The command tool can then read this in as a non-delimited CSV file. Picking just the xml and dll files out, the process then follows the same approach as the Uninstaller converting this into a set of batch commands:
 
 ![Installer Commands](assets/analytic-app-installer/install-commands.jpg)
 
@@ -187,4 +195,44 @@ So far, we have got the process to produce a set of commands which will delete e
 
 ![Run the commands](assets/analytic-app-installer/execution.jpg)
 
+The first task is to union the uninstall and install commands. I also add a single `echo` command to the top of the list to ensure there are some commands. Each command also has whether it is a User or Admin command. The second part of this section just looks to see if there are any Admin command appending this to the command and removing the Mode column.
 
+![Commands to Execute](assets/analytic-app-installer/commands-to-execute.jpg)
+
+This table is then fed into a [Block Until Done](https://help.alteryx.com/11.7/BlockUntilDone.htm) tool. One of the great features of this tool is that it will execute each output in sequence sending all records to output 1 before proceeding to output 2. **A word of warning on using this:** when I put a Union joining another part of the flow to this I found it made it that execution of Output 2 occured before Output 1 completed.
+
+The first output is used to write to commands to a batch file in the workflow's temporary directory. The second output is used to execute this batch file. It does this using a formula tool to make the command@
+
+```
+IIF([Admin],
+'@echo off
+powershell "Start-Process -FilePath ' + 
+"'" + FileAddPaths([Engine.TempFilePath], "Install.bat") + "'" 
+ + ' -verb RunAs -Wait"', 
+'@echo off
+"' + FileAddPaths([Engine.TempFilePath], "Install.bat") + '"')
+```
+
+If there are any Admin command then PowerShell will be used to promote the process otherwise the batch file is just run. The command tool writes this single formula to another batch file and then executes this process.
+
+### PDF Viewer
+
+The final part of the installer is a viewer for the function manual. This is a fairly straight forward process using similar techniques to the previous sections:
+
+- The whole container will be disabled if running in Uninstall mode
+- The pdf files will be downloaded to known file names
+- The filenames are converted into `START` commands 
+- These commands are written to a batch file and then this is run to open in the system PDF viewer
+
+## Summing Up
+
+This was an interesting experiment in what was possible within an Analytic App with a few useful tricks:
+
+- Putting values in columns for use in Drop Down boxes or List boxes
+- Disabling Tool Containers or Detours controlled by Conditions and Actions
+- Writing batch files before executing them in a Command tool
+- Using a Block Until Done tool to sequence execution
+- Reading values from the Windows Registry
+- Using PowerShell to extract zip files and getting a list of files
+
+Plus along the way a few useful endpoints for working with GitHub.
