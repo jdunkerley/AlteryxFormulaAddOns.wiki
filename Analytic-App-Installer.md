@@ -175,7 +175,7 @@ If not detoured (again controlled by the condition) then this will download the 
 
 ![Installer Command Tool](assets/analytic-app-installer/command-tool.jpg)
 
-The Write Source is just to a temporary CSV file which is no used by the process. As the Download tool was configured to save the zip file as `Install.zip`, the PowerShell commands are:
+The Write Source is just to a temporary CSV file which is not used by the process. As the Download tool was configured to save the zip file always as `Install.zip`, the PowerShell commands are fixed as:
 
 ```powershell
 DEL Install -Force; 
