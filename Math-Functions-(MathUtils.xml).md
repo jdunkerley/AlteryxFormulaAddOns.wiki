@@ -18,7 +18,7 @@ Version of the MOD function allowing for floating point numbers.
 - If either `Modulo` or `Divisor` are `NULL`, returns `NULL`.
 - If `Divisor` is 0, then result will be `NULL`.
 
-## HEXBINX ##
+## HexBinX ##
 
 *Added to `Spatial` category*
 
@@ -40,7 +40,7 @@ Given a point (X, Y), returns the X co-ordinate of the center of hexagonal bin c
 - If `PointX` or `PointY` is `NULL`, returns `NULL`.
 - If `Radius` is `NULL`, uses 1.
 
-## HEXBINY ##
+## HexBinY ##
 
 *Added to `Spatial` category*
 
@@ -77,7 +77,7 @@ Given a probability, `P`, convert into the value on a Triagular distribution wit
 - If `P` is less than `0` or greater than `1`, returns `NULL`.
 - Use the `Rand()` function to generate a random value of `P`.
 
-## AVG ##
+## Avg ##
 
 *C++ Function - Average*
 
@@ -96,7 +96,7 @@ Computes the average (mean) of a set inputs ignoring `NULL` values.
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns `NULL`.
 
-## COUNT ##
+## Count ##
 
 *C++ Function - Count*
 
@@ -116,7 +116,7 @@ Counts the number of values which are not `NULL`.
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns 0.
 
-## SUM ##
+## Sum ##
 
 *C++ Function - Sum*
 
@@ -133,7 +133,7 @@ Computes the total of a set inputs ignoring `NULL` values.
 - Minimum of 2 parameters, but can be as many as you need.
 - If all parameters are null, returns 0.
 
-## DEG ##
+## Deg ##
 
 **Syntax**: `DEG(radians)`
 
@@ -143,7 +143,7 @@ Computes the total of a set inputs ignoring `NULL` values.
 
 Converts from radians to degrees.
 
-## RAD ##
+## Rad ##
 
 **Syntax**: `RAD(degrees)`
 
@@ -153,7 +153,7 @@ Converts from radians to degrees.
 
 Converts from degrees to radians.
 
-## NORMDIST ##
+## NormDist ##
 
 *C++ Function - NormDist*
 
@@ -162,7 +162,7 @@ Converts from degrees to radians.
 
 Computes either probability mass function or cumulative distribution function value of x on a Normal distribution with specified Mean and Standard Deviation.
 
-## NORMINV ##
+## NormInv ##
 
 *C++ Function - NormInv*
 
@@ -171,7 +171,7 @@ Computes either probability mass function or cumulative distribution function va
 
 Computes the inverse of cumulative distribution function value for a specified value of P on a Normal distribution with specified Mean and Standard Deviation.
 
-## LOGNORMDIST ##
+## LogNormDist ##
 
 *C++ Function - LogNormDist*
 
@@ -180,7 +180,7 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 Computes either probability mass function or cumulative distribution function value of x on a Log Normal distribution with specified Location and Scale.
 
-## LOGNORMINV ##
+## LogNormInv ##
 
 *C++ Function - LogNormInv*
 
@@ -189,7 +189,7 @@ Computes either probability mass function or cumulative distribution function va
 
 Computes the inverse of cumulative distribution function value for a specified value of P on a Log Normal distribution with specified Location and Scale.
 
-## TDIST ##
+## TDist ##
 
 *C++ Function - TDist*
 
@@ -197,7 +197,7 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 Computes the two-tailed probability on a student T distribution with specified degrees of freedom for a value of x.
 
-## TINV ##
+## TInv ##
 
 *C++ Function - TInv*
 
@@ -205,7 +205,7 @@ Computes the two-tailed probability on a student T distribution with specified d
 
 Computes the inverse of cumulative distribution function value for a specified value of P on the two tailed student T distribution with specified degrees of freedom.
 
-## CHIDIST ##
+## ChiDist ##
 
 *C++ Function - ChiDist*
 
@@ -213,10 +213,20 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 Computes the right-tailed probability on a Chi-Squared distribution with specified degrees of freedom for a value of x.
 
-## CHIINV ##
+## ChiInv ##
 
 *C++ Function - ChiInv*
 
 **Syntax**: `CHIINV(P, DegreesOfFreedom)`
 
 Computes the inverse of the right-tailed probability for a specified value of P on the Chi-Squared distribution with specified degrees of freedom.
+
+## Phi ##
+
+**Syntax**: `PHI()`
+
+**Examples**:
+
+- `PHI()` *returns* 2.61803398875
+
+Returns the golden ratio constant.

@@ -167,6 +167,45 @@ Returns the quarter of the date as a number (1 - 4).
 
 Returns the day of the year as a number (1 - 366).
 
+## Hour ##
+
+*Added to `Time` category*
+
+**Syntax**: `HOUR(DateTime)`
+
+**Examples**:
+
+- `HOUR('11:22:33')` *returns* `11`
+- `HOUR('2010-12-31 11:22:33')` *returns* `11`
+
+Returns the hour as a number (0 - 23).
+
+## Minute ##
+
+*Added to `Time` category*
+
+**Syntax**: `MINUTE(DateTime)`
+
+**Examples**:
+
+- `MINUTE('11:22:33')` *returns* `22`
+- `MINUTE('2010-12-31 11:22:33')` *returns* `22`
+
+Returns the minute as a number (0 - 59).
+
+## Second ##
+
+*Added to `Time` category*
+
+**Syntax**: `SECOND(DateTime)`
+
+**Examples**:
+
+- `SECOND('11:22:33')` *returns* `33`
+- `SECOND('2010-12-31 11:22:33')` *returns* `33`
+
+Returns the second as a number (0 - 59).
+
 ## WeekStart ##
 
 **Syntax**: `WEEKSTART(DateTime)`

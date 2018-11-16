@@ -116,7 +116,7 @@ Creates a date and time from numerical inputs of `Year`, `Month`, `Day`, `Hour`,
 
 - *As of version 1.3, this checks the validity of the inputs and will warn if invalid.*
 
-## TDIST ##
+## TDist ##
 
 *C++ Function - TDist*
 
@@ -124,7 +124,7 @@ Creates a date and time from numerical inputs of `Year`, `Month`, `Day`, `Hour`,
 
 Computes the two-tailed probability on a student T distribution with specified degrees of freedom for a value of x.
 
-## TINV ##
+## TInv ##
 
 *C++ Function - TInv*
 
@@ -132,7 +132,7 @@ Computes the two-tailed probability on a student T distribution with specified d
 
 Computes the inverse of cumulative distribution function value for a specified value of P on the two tailed student T distribution with specified degrees of freedom.
 
-## CHIDIST ##
+## ChiDist ##
 
 *C++ Function - ChiDist*
 
@@ -140,7 +140,7 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 Computes the right-tailed probability on a Chi-Squared distribution with specified degrees of freedom for a value of x.
 
-## CHIINV ##
+## ChiInv ##
 
 *C++ Function - ChiInv*
 
