@@ -131,3 +131,13 @@ Returns the Roman Numeral representation of a number. Valid inputs from 1 to 500
 - `FROMROMAN('X')` *returns* `10`
 
 Returns numeric value of a the Roman Numeral. Only tested to 5000, but should cope with a longer list of Ms!
+
+## RandomString ##
+
+**Syntax**: `RANDOMSTRING()`
+
+Creates a random string from a template
+
+
+- [RandomIPAddress](String-Functions-(StringUtils.xml)#randomipaddress): Creates a random IP address, can be contrained by a CIDR range
+- [RandomItem](String-Functions-(StringUtils.xml)#randomitem): Picks a random item from the list of parameters

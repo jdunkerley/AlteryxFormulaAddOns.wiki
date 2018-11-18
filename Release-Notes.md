@@ -1,11 +1,28 @@
-## Version 1.4 (Planned - For Inspire Europe 2017)
+## Version 1.4 (Planned - For December 2018)
 
-- *ToDo:* Add TimeFromAMPM function
+- Added Hour function
+- Added Minute function
+- Added Second function
+- Added Century function
+- Added Phi function to return Golden Ratio
+- Added RandomString function (to document)
+- Added RandomItem function (to document)
+- Added RandomIPAddress function (to document)
+- Added Log function (to document)
+- Added VarNum function (to document)
+- Added VarNumExists function (to document)
+- Added VarText function (to document)
+- Added VarTextExists function (to document)
+- Added VarReset function (to document)
+- Added VarList function (to document)
+
 - *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
 - *ToDo:* Add FindStringLast function finding last index of a target
-- *ToDo:* Add char shift function (based on John Schneider's work)
+- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea): In progress
 - *ToDo:* Create AddWeekDays function
-- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea)
+
+- *ToDo:* Add TimeFromAMPM function: Undecided
+- *ToDo:* Add char shift function (based on John Schneider's work)
 
 ## Version 1.3 (7 Aug 2017)
 

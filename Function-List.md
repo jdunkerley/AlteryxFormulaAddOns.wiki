@@ -26,6 +26,7 @@ Math based functions that I havent got a better home for!
 - [TInv](Math-Functions-(MathUtils.xml)#tinv): Compute inverse CDF on Normal distribution
 - [ChiDist](Math-Functions-(MathUtils.xml)#chidist): Compute PDF or CDF on Log Normal distribution
 - [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Log Normal distribution
+- [Phi](Math-Functions-(MathUtils.xml)#phi): Returns the Golden Ration constant
 
 ### [[DateUtils|Date-and-Time-Functions-(DateUtils.xml)]]
 
@@ -46,12 +47,18 @@ Some additional functions for working with Dates and to a certain extent Times.
 
 #### Date Part Functions (returns numbers)
 
-- [Day](Date-and-Time-Functions-(DateUtils.xml)#day): Get the day of the Month [1-31]
+- [Day](Date-and-Time-Functions-(DateUtils.xml)#day): Gets the day of the Month [1-31]
 - [Month](Date-and-Time-Functions-(DateUtils.xml)#month): Gets the month number [1-12]
 - [Year](Date-and-Time-Functions-(DateUtils.xml)#year): Gets the four digit year
 - [WeekDay](Date-and-Time-Functions-(DateUtils.xml)#weekday): Gets the day of the week [Sunday (0) through to Saturday (6)]
 - [Quarter](Date-and-Time-Functions-(DateUtils.xml)#quarter): Gets the quarter of the date [1-4]
 - [OrdinalDay](Date-and-Time-Functions-(DateUtils.xml)#ordinalday): Gets the day of the year [1-366]
+
+#### Time Part Functions (returns numbers)
+
+- [Hour](Date-and-Time-Functions-(DateUtils.xml)#hour): Gets the hour of the time [0-23]
+- [Minute](Date-and-Time-Functions-(DateUtils.xml)#minute): Gets the minute of the time [0-59]
+- [Second](Date-and-Time-Functions-(DateUtils.xml)#second): Gets the second of the time [0-59]
 
 #### Period Start and End
 
@@ -77,6 +84,14 @@ A few extension methods for working with strings.
 - [LeftPart](String-Functions-(StringUtils.xml)#leftpart): Gets the text before the first instance of a separator
 - [RightPart](String-Functions-(StringUtils.xml)#rightpart): Gets the text after the first instance of a separator
 - [Split](String-Functions-(StringUtils.xml)#split): Splits a string into tokens and then returns the specified instance
+
+### Generator Functions
+
+A set of functions used for creating values
+
+- [RandomString](String-Functions-(StringUtils.xml)#randomstring): Creates a random string from a template
+- [RandomIPAddress](String-Functions-(StringUtils.xml)#randomipaddress): Creates a random IP address, can be contrained by a CIDR range
+- [RandomItem](String-Functions-(StringUtils.xml)#randomitem): Picks a random item from the list of parameters
 
 #### Retired Functions
 
