@@ -15,11 +15,14 @@
 - Added VarTextExists function (to document)
 - Added VarReset function (to document)
 - Added VarList function (to document)
+- Added RangeJoin function (to document)
+- Added DatePart function like SQL (with thanks to Sean Adams for the idea): In progress and to document
 
+- *ToDo:* Fix version insert text
 - *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
 - *ToDo:* Add FindStringLast function finding last index of a target
-- *ToDo:* DatePart function like SQL (with thanks to Sean Adams for the idea): In progress
 - *ToDo:* Create AddWeekDays function
+- *ToDo:* Create Week function
 
 - *ToDo:* Add TimeFromAMPM function: Undecided
 - *ToDo:* Add char shift function (based on John Schneider's work)
