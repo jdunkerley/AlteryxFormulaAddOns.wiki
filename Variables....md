@@ -17,4 +17,6 @@ The Text and Number functions act in the same way. There are four functions to m
 - *VarTextExists* and *VarNumExists*: these check for the existence of a variable and return true or false
 - *VarText* and *VarNum*: these get or set the value of variables
 
+For example:
+- `VarTextExist("Demo")` will return false if "Demo" has not been set.
 
