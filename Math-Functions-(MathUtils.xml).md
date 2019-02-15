@@ -10,10 +10,24 @@ This provides some additional math functions.
 
 **Examples**:
 
-- `MODULO(1, 2)` *returns* 1
-- `MODULO(2.25, 1.5)` *returns* 0.75
+- `MODULO(1, 2)` *returns* `1`
+- `MODULO(2.25, 1.5)` *returns* `0.75`
 
 Version of the MOD function allowing for floating point numbers.
+
+- If either `Modulo` or `Divisor` are `NULL`, returns `NULL`.
+- If `Divisor` is 0, then result will be `NULL`.
+
+## Sign ##
+
+**Syntax**: `SIGN(Number)`
+
+**Examples**:
+
+- `SIGN(1)` *returns* `1`
+- `SIGN(-3.4)` *returns* `-1`
+
+Determines the SIGN of the input. 
 
 - If either `Modulo` or `Divisor` are `NULL`, returns `NULL`.
 - If `Divisor` is 0, then result will be `NULL`.

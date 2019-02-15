@@ -130,7 +130,18 @@ Returns the month as a number (1 - 12).
 - `YEAR('2010-12-31')` *returns* `2010`
 - `YEAR('2010-12-31 11:22:33')` *returns* `2010`
 
-Returns the four digit year as number.
+Returns the four digit year as a number.
+
+## Century ##
+
+**Syntax**: `CENTURY(DateTime)`
+
+**Examples**:
+
+- `CENTURY('2010-12-31')` *returns* `21`
+- `CENTURY('2010-12-31 11:22:33')` *returns* `21`
+
+Returns the century as a number.
 
 ## WeekDay ##
 

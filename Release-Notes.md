@@ -1,4 +1,10 @@
-## Version 1.4 (Planned - For December 2018)
+## Version 1.5 Ideas
+
+- *Idea:* Add ValidDate, ValidTime, ValidDateTime functions
+- *Idea:* Experiment with C++ Date part functions vs calling new native functions
+- *Idea:* Contorl of weekday which is 0 in WEEKDAY
+
+## Version 1.4 (Planned - For February 2019)
 
 - Added Hour function
 - Added Minute function
@@ -17,12 +23,18 @@
 - Added VarList function (to document)
 - Added RangeJoin function (to document)
 - Added DatePart function like SQL (with thanks to Sean Adams for the idea): In progress and to document
+- Fixed version insert text
+- Added Sign function
+- New checking system for coverage of documents and tests
 
-- *ToDo:* Fix version insert text
-- *ToDo:* Add DIV and SIGN functions (to join the MODULO function)
+### In Progress ###
+
+- *ToDo:* Add DIV functions (to join the MODULO function)
 - *ToDo:* Add FindStringLast function finding last index of a target
 - *ToDo:* Create AddWeekDays function
 - *ToDo:* Create Week function
+
+### Undecided ###
 
 - *ToDo:* Add TimeFromAMPM function: Undecided
 - *ToDo:* Add char shift function (based on John Schneider's work)
