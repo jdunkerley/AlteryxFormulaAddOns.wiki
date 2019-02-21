@@ -45,7 +45,7 @@ Gets the part of `Text` after the `Delimiter`.
 
 *C++ Function - Split*
 
-**Syntax**: `SPLIT(Text, Delimiter, Index)'
+**Syntax**: `SPLIT(Text, Delimiter, Index)`
 
 **Examples**:
 

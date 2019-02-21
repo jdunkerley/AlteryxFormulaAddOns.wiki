@@ -79,6 +79,20 @@ Appends Midnight to a `Date` to create a `DateTime` value
 
 - Only sanity checking is on the length of the field past. If not 10 (a Date) or 19 (a DateTime), returns `NULL`.
 
+## ToTime ##
+
+**Syntax**: `TOTIME(DateTime)`
+
+**Examples**:
+
+- `TOTIME('2010-12-31')` *returns* `00:00:00`
+- `TOTIME('2010-12-31 11:22:33')` *returns* `11:22:33`
+- `TOTIME('11:22:33')` *returns* `11:22:33`
+
+Gets the time of day from the input.
+
+- Only sanity checking is on the length of the field past. If not 10 (a Date) or 19 (a DateTime) or 8 (a Time), returns `NULL`.
+
 ## DateFromMDY ##
 
 **Syntax**: `DATEFROMMDY(MDYString)`
@@ -98,6 +112,28 @@ Parse a string in Month Day Year format to a Date (copes without leading 0s and 
 - `DATEFROMDMY('7/2/17')` *returns* `2017-07-02`
 
 Parse a string in Day Month Year format to a Date (copes without leading 0s and different separators)
+
+## DatePart ##
+
+**Syntax**: `DATEPART(Interval, DateTime)`
+
+**Interval Specifiers**
+
+|Interval|Meaning|
+|---|---|
+|`century`, `cc`, `c`, `%c`|Year|
+|`year`, `yyyy`, `yy`, `%y`|Year|
+|`quarter`, `qq`, `q`|Quarter|
+|`month`, `mm`, `m`|month|
+dayofyear = Day of the year
+day, dy, y = Day
+week, ww, wk = Week
+weekday, dw, w = Weekday
+hour, hh = hour
+minute, mi, n = Minute
+second, ss, s = Second
+millisecond, ms = Millisecond
+
 
 ## Day ##
 

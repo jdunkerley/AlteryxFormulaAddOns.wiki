@@ -42,6 +42,7 @@ Some additional functions for working with Dates and to a certain extent Times.
 - [MakeDateTime](Date-and-Time-Functions-(DateUtils.xml)#makedatetime): Create a new `DateTime` from Year, Month, Day, Hour, Minute, Second *(C++)*
 - [ToDate](Date-and-Time-Functions-(DateUtils.xml)#todate): Truncate a `DateTime` to a `Date`
 - [ToDateTime](Date-and-Time-Functions-(DateUtils.xml)#todatetime): Appends midnight to a `Date` to create a `DateTime`
+- [ToTime](Date-and-Time-Functions-(DateUtils.xml)#totime): Get the time from a `DateTime`, `Date` (defaults to `00:00:00`) or a `Time`.
 
 #### Date Time Parse Functions ####
 
@@ -57,6 +58,7 @@ Some additional functions for working with Dates and to a certain extent Times.
 - [WeekDay](Date-and-Time-Functions-(DateUtils.xml)#weekday): Gets the day of the week [Sunday (0) through to Saturday (6)]
 - [Quarter](Date-and-Time-Functions-(DateUtils.xml)#quarter): Gets the quarter of the date [1-4]
 - [OrdinalDay](Date-and-Time-Functions-(DateUtils.xml)#ordinalday): Gets the day of the year [1-366]
+- [DatePart](Date-and-Time-Functions-(DateUtils.xml)#datepart): Replicates the SQL DatePart function, getting a specified part of the datetime input
 
 #### Time Part Functions (returns numbers) ####
 

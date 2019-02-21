@@ -38,7 +38,8 @@ If the first parameter is `NULL`, returns the second parameter.
 
 *C++ Function - Coalesce*
 
-**Syntax**: `COALESCE(Value1, Value2, ...)` *Takes variable number of parameters.*
+**Syntax**: `COALESCE(Value1, Value2, ...)`
+*Takes variable number of parameters.*
 
 **Examples**:
 

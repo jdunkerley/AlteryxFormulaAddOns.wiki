@@ -95,7 +95,8 @@ Given a probability, `P`, convert into the value on a Triagular distribution wit
 
 *C++ Function - Average*
 
-**Syntax**: `AVG(Value1, Value2, ...)` *Takes variable number of parameters.*
+**Syntax**: `AVG(Value1, Value2, ...)`
+*Takes variable number of parameters.*
 
 **Examples**:
 
@@ -114,7 +115,8 @@ Computes the average (mean) of a set inputs ignoring `NULL` values.
 
 *C++ Function - Count*
 
-**Syntax**: `COUNT(Value1, Value2, ...)` *Takes variable number of parameters.*
+**Syntax**: `COUNT(Value1, Value2, ...)`
+*Takes variable number of parameters.*
 
 **Examples**:
 
@@ -134,7 +136,8 @@ Counts the number of values which are not `NULL`.
 
 *C++ Function - Sum*
 
-**Syntax**: `SUM(Value1, Value2, ...)` *Takes variable number of parameters.*
+**Syntax**: `SUM(Value1, Value2, ...)`
+*Takes variable number of parameters.*
 
 - `SUM(1, 2)` *returns* `3`
 - `SUM(1, NULL)` *returns* `1`
@@ -149,7 +152,7 @@ Computes the total of a set inputs ignoring `NULL` values.
 
 ## Deg ##
 
-**Syntax**: `DEG(radians)`
+**Syntax**: `DEG(Radians)`
 
 - `DEG(0)` *returns* `0`
 - `DEG(1)` *returns* `57.29577951`
@@ -189,8 +192,8 @@ Computes the inverse of cumulative distribution function value for a specified v
 
 *C++ Function - LogNormDist*
 
-**Syntax**: `LOGNORMDIST(X, Mean, StDev, Cumulative)`
-**Defaults:** *Mean* = 0, *StDev* = 1, *Cumulative* = false
+**Syntax**: `LOGNORMDIST(X, Location, Scale, Cumulative)`
+**Defaults:** *Location* = 0, *Scale* = 1, *Cumulative* = false
 
 Computes either probability mass function or cumulative distribution function value of x on a Log Normal distribution with specified Location and Scale.
 
@@ -198,8 +201,8 @@ Computes either probability mass function or cumulative distribution function va
 
 *C++ Function - LogNormInv*
 
-**Syntax**: `LOGNORMINV(P, Mean, StDev)`
-**Defaults:** *Mean* = 0, *StDev* = 1
+**Syntax**: `LOGNORMINV(P, Location, Scale)`
+**Defaults:** *Location* = 0, *Scale* = 1
 
 Computes the inverse of cumulative distribution function value for a specified value of P on a Log Normal distribution with specified Location and Scale.
 

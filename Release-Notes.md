@@ -1,8 +1,11 @@
 ## Version 1.5 Ideas
 
+- *ToDo:* Expanded DateTime with Millisecond (and smaller) support functions
+- *ToDo:* Add TimeFromAMPM function: Undecided
 - *Idea:* Add ValidDate, ValidTime, ValidDateTime functions
 - *Idea:* Experiment with C++ Date part functions vs calling new native functions
 - *Idea:* Contorl of weekday which is 0 in WEEKDAY
+- *Idea:* Add char shift function (based on John Schneider's work)
 
 ## Version 1.4 (Planned - For February 2019)
 
@@ -26,18 +29,13 @@
 - Fixed version insert text
 - Added Sign function
 - New checking system for coverage of documents and tests
+- Added FindStringLast function finding last index of a target (to document)
 
 ### In Progress ###
 
-- *ToDo:* Add DIV functions (to join the MODULO function)
-- *ToDo:* Add FindStringLast function finding last index of a target
+- *ToDo:* Add QUOTIENT functions (to join the MODULO function)
 - *ToDo:* Create AddWeekDays function
 - *ToDo:* Create Week function
-
-### Undecided ###
-
-- *ToDo:* Add TimeFromAMPM function: Undecided
-- *ToDo:* Add char shift function (based on John Schneider's work)
 
 ## Version 1.3 (7 Aug 2017)
 
