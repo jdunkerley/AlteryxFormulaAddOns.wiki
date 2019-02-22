@@ -14,28 +14,29 @@
 - Added Second function
 - Added Century function
 - Added Phi function to return Golden Ratio
-- Added RandomString function (to document)
-- Added RandomItem function (to document)
-- Added RandomIPAddress function (to document)
-- Added Log function (to document)
-- Added VarNum function (to document)
-- Added VarNumExists function (to document)
-- Added VarText function (to document)
-- Added VarTextExists function (to document)
-- Added VarReset function (to document)
-- Added VarList function (to document)
-- Added RangeJoin function (to document)
-- Added DatePart function like SQL (with thanks to Sean Adams for the idea): In progress and to document
+- Added RandomString function (to document, test)
+- Added RandomItem function (to document, test)
+- Added RandomIPAddress function (to document, test)
+- Added Log function (to document, test)
+- Added VarNum function (to document, test)
+- Added VarNumExists function (to document, test)
+- Added VarText function (to document, test)
+- Added VarTextExists function (to document, test)
+- Added VarReset function (to document, test)
+- Added VarList function (to document, test)
+- Added RangeJoin function (to document, test)
+- Added DatePart function like SQL (with thanks to Sean Adams for the idea) (to document)
 - Fixed version insert text
 - Added Sign function
 - New checking system for coverage of documents and tests
 - Added FindStringLast function finding last index of a target (to document)
+- Added QUOTIENT function (to join the MODULO function) (to document, test)
+- Added INT function to round towards 0 (to document, test)
 
 ### In Progress ###
 
-- *ToDo:* Add QUOTIENT functions (to join the MODULO function)
-- *ToDo:* Create AddWeekDays function
 - *ToDo:* Create Week function
+- *ToDo:* Create AddWeekDays function
 
 ## Version 1.3 (7 Aug 2017)
 
