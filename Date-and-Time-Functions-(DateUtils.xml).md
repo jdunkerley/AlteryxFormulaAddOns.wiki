@@ -117,6 +117,10 @@ Parse a string in Day Month Year format to a Date (copes without leading 0s and 
 
 **Syntax**: `DATEPART(Interval, DateTime)`
 
+**Examples**:
+
+
+
 **Interval Specifiers**
 
 |Interval|Meaning|
@@ -124,16 +128,14 @@ Parse a string in Day Month Year format to a Date (copes without leading 0s and 
 |`century`, `cc`, `c`, `%c`|Year|
 |`year`, `yyyy`, `yy`, `%y`|Year|
 |`quarter`, `qq`, `q`|Quarter|
-|`month`, `mm`, `m`|month|
-dayofyear = Day of the year
-day, dy, y = Day
-week, ww, wk = Week
-weekday, dw, w = Weekday
-hour, hh = hour
-minute, mi, n = Minute
-second, ss, s = Second
-millisecond, ms = Millisecond
-
+|`month`, `mm`, `m`|Month|
+|`dayofyear`|Day of the year|
+|`day`, `dy`, `y`|Day|
+|`week`, `ww`, `wk`|Week|
+|`weekday`, `dw`, `w`|Weekday|
+|`hour`, `hh`|Hour|
+|`minute`, `mi`, `n`|Minute|
+|`second`, `ss`, `s`|Second|
 
 ## Day ##
 

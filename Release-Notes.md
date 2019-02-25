@@ -26,16 +26,16 @@
 - Added VarList function (to document, test)
 - Added RangeJoin function (to document, test)
 - Added DatePart function like SQL (with thanks to Sean Adams for the idea) (to document)
-- Fixed version insert text
 - Added Sign function
-- New checking system for coverage of documents and tests
 - Added FindStringLast function finding last index of a target (to document)
-- Added QUOTIENT function (to join the MODULO function) (to document, test)
-- Added INT function to round towards 0 (to document, test)
+- Added QUOTIENT function (to join the MODULO function) (to document)
+- Added INT function to round towards 0 (to document)
+- Added WEEKNUM function
+- *Bug*: Fixed version insert text
+- New checking system for coverage of documents and tests
 
 ### In Progress ###
 
-- *ToDo:* Create Week function
 - *ToDo:* Create AddWeekDays function
 
 ## Version 1.3 (7 Aug 2017)
