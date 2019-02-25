@@ -5,13 +5,14 @@
 - *Idea:* Add ValidDate, ValidTime, ValidDateTime functions
 - *Idea:* Experiment with C++ Date part functions vs calling new native functions
 - *Idea:* Contorl of weekday which is 0 in WEEKDAY
+- *Idea:* DateTrunc - better DateTimeTrim (more options)
 - *Idea:* Add char shift function (based on John Schneider's work)
 
 ## Version 1.4 (Planned - For February 2019)
 
-- Added Hour function
-- Added Minute function
-- Added Second function
+- Added [Hour](Date-and-Time-Functions-(DateUtils.xml)#hour) function
+- Added [Minute](Date-and-Time-Functions-(DateUtils.xml)#minute) function
+- Added [Second](Date-and-Time-Functions-(DateUtils.xml)#second) function
 - Added Century function
 - Added Phi function to return Golden Ratio
 - Added RandomString function (to document, test)
