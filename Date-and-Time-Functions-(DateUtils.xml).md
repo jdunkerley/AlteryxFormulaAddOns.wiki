@@ -125,14 +125,14 @@ Parse a string in Day Month Year format to a Date (copes without leading 0s and 
 
 |Interval|Meaning|
 |---|---|
-|`century`, `cc`, `c`, `%c`|Year|
+|`century`, `cc`, `c`, `%c`|Century|
 |`year`, `yyyy`, `yy`, `%y`|Year|
 |`quarter`, `qq`, `q`|Quarter|
 |`month`, `mm`, `m`|Month|
 |`dayofyear`|Day of the year|
 |`day`, `dy`, `y`|Day|
-|`week`, `ww`, `wk`|Week|
-|`weekday`, `dw`, `w`|Weekday|
+|`week`, `ww`, `wk`|Week number (Starting on Sunday before or equal to 1st January)|
+|`weekday`, `dw`, `w`|Weekday (0 Sunday - 6 Saturday)|
 |`hour`, `hh`|Hour|
 |`minute`, `mi`, `n`|Minute|
 |`second`, `ss`, `s`|Second|
