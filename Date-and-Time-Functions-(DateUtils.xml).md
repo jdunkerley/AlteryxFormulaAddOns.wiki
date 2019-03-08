@@ -128,14 +128,16 @@ Parse a string in Day Month Year format to a Date (copes without leading 0s and 
 |`century`, `cc`, `c`, `%c`|Century|
 |`year`, `yyyy`, `yy`, `%y`|Year|
 |`quarter`, `qq`, `q`|Quarter|
-|`month`, `mm`, `m`|Month|
-|`dayofyear`|Day of the year|
-|`day`, `dy`, `y`|Day|
-|`week`, `ww`, `wk`|Week number (Starting on Sunday before or equal to 1st January)|
-|`weekday`, `dw`, `w`|Weekday (0 Sunday - 6 Saturday)|
-|`hour`, `hh`|Hour|
-|`minute`, `mi`, `n`|Minute|
-|`second`, `ss`, `s`|Second|
+|`month`, `mm`, `m`, `%m` (Case sensitive)|Month|
+|`dayofyear`, `dy`, `y`, `%j`|Day of the year|
+|`day`, `dd`, `d`, `%d`, `%e`|Day|
+|`weekday`, `dw`, `w`, `%w`|Weekday (0 Sunday - 6 Saturday)|
+|`%u`|Weekday (1 Monday - 7 Sunday)|
+|`week`, `ww`, `wk`, `%u`|Week number (Starting on Sunday before or equal to 1st January)|
+|`hour`, `hh`, `h`, `%h`, `%k`|Hour in 24 hour format (0 - 23)|
+|`%i`, `%l`|Hour in 12 hour format (1 - 12)|
+|`minute`, `mi`, `n`, `%M` (Case sensitive)|Minute|
+|`second`, `ss`, `s`, `%s`|Second|
 
 ## Day ##
 

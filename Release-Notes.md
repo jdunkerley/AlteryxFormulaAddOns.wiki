@@ -18,13 +18,12 @@
 - Added RandomString function (to document, test)
 - Added RandomItem function (to document, test)
 - Added RandomIPAddress function (to document, test)
-- Added Log function (to document, test)
-- Added VarNum function (to document, test)
-- Added VarNumExists function (to document, test)
-- Added VarText function (to document, test)
-- Added VarTextExists function (to document, test)
+- Added LogToFile function (to document, test)
+- Added VarNum, VarNumExists functions (to document, test)
+- Added VarText, VarTextExists functions (to document, test)
 - Added VarReset function (to document, test)
-- Added VarList function (to document, test)
+- Added VarPrint function (to document, test)
+- Added VarListGet, VarListExists, VarListLength, VarListAdd, VarListRemove, VarListSet, VarListInsert function (to document, test)
 - Added RangeJoin function (to document, test)
 - Added DatePart function like SQL (with thanks to Sean Adams for the idea) (to document)
 - Added Sign function
@@ -32,12 +31,11 @@
 - Added QUOTIENT function (to join the MODULO function) (to document)
 - Added INT function to round towards 0 (to document)
 - Added WEEKNUM function
+- Added WORKDAY function
+- Added TOTIME function
+- Added INT function (rounds towards 0)
 - *Bug*: Fixed version insert text
 - New checking system for coverage of documents and tests
-
-### In Progress ###
-
-- *ToDo:* Create AddWeekDays function
 
 ## Version 1.3 (7 Aug 2017)
 
