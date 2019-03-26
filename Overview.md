@@ -26,7 +26,7 @@ The newest release is always available from [GitHub](https://github.com/jdunkerl
 
 The two zip files contain the actual add in (`AlteryxAbacus.v.1.3.0.0.zip`) and the set of test workflows (`AlteryxAbacus.v.1.3.0.0.Tests.zip`). The `Manual.pdf` contains a snapshot of the [documentation wiki](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki) produced when the relase was packaged. Finally, the source code is included as both a zip and a tar.gz file.
 
-To install onto Alteryx Designer (or Server), you just need to download the main zip file. You can then extract it and run `Install.bat`. This should install the functions into Alteryx. To uninstall, run `Uninstall.bat`. These scripts have been tested on Windows 10, but will need administrator access to run.
+To install onto Alteryx Designer (or Server), you just need to download the main zip file. You can then extract it and run `Install.bat`. This should install the functions into Alteryx. To uninstall, run `Uninstall.bat`. These scripts have been tested on Windows 10, but will need administrator access to run. There is also a couple of Windows 7 compatible scripts included in the zip file. 
 
 # [Date and Time](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/Date-and-Time-Functions-%28DateUtils.xml%29)
 
@@ -133,11 +133,19 @@ The `Install - Debug.bat`, `Install - Release.bat` and `LinkDebug.ps1` will eith
 ├── StringUtils.xml
 ```
 
-## Documentation and Coverage
+## Documentation and Test Coverage
 
-```
-├── Coverage.yxmd
-```
+A new addition in version 1.4 is a new workflow `Coverage.yxmd` which performs various static checks on the library. It looks for the following issues:
+
+- The name is in upper case
+- The text inserted matches the name of the function
+- If an XML function, fixed number of parameters and that all are used
+- If a C++ function, check entry point matches name
+- A test workflow for the function exists
+- An entry exists in the [function list](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/README.md)
+- A documentation entry has been created in the [wiki](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki)
+
+This workflow uses a lot of convention to ensure that the add in is well tested and documented. By using this technique, I have found various issues that I had missed in previous versions. While I expect some work would be needed, the `Coverage.yxmd` workflow could easily be adjusted to check any custom function add in.
 
 ## Packaging
 
@@ -145,12 +153,22 @@ The last of the project consists of tools for packaging and releasing:
 
 ```
 ├── CreateRelease.ps1
+└── vswhere.exe
+```
+
+These scripts are responsible for creating a new release package. This will locate Visual Studio and run a build of the C++ code in Release mode, before using the local testing set up to install and run the unit tests. Assuming this is successful, it will then create a zip file containing all the XML files and the compiled DLL file and the following installation scripts:
+
+```
 ├── Install.bat
 ├── Installer.ps1
-├── Installer.yxwz
 ├── Install Win7.bat
 ├── Uninstall.bat
 ├── Uninstaller.ps1
 ├── Uninstall Win7.bat
-└── vswhere.exe
 ```
+
+These scripts allow for manual installation if the analytic app fails. The final steps of creating a release is to package up the tests scripts into their own zip file and to create a PDF document based on the wiki pages (this is done using Pandoc).
+
+# Wrapping Up
+
+Hopefully these functions are helpful and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/) or raise an issue on GitHub.
