@@ -7,6 +7,20 @@ As Alteryx represents Dates, Times and DateTimes as strings they can also be use
 
 **Unit tests for all these functions in [StringUtils.Test](https://github.com/jdunkerley/AlteryxFormulaAddOns/tree/master/StringUtils.Test) folder.**
 
+## FindStringLast ##
+
+**Syntax**: `FINDSTRINGLAST(Haystack, Needle)`
+
+**Examples**:
+
+- `FINDSTRINGLAST('Hello World', 'World')` *returns* `6`
+- `FINDSTRINGLAST('Hello World', NULL())` *returns* `0`
+- `FINDSTRINGLAST('This is some text', 'World')` *returns* `-1`
+
+Gets the index of the last `Needle` in the `Haystack` string. If not found will return `-1`.
+
+- Return index starts at 0.
+
 ## LeftPart ##
 
 **Syntax**: `LEFTPART(Text, Delimiter)`

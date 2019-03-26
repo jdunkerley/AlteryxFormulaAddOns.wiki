@@ -13,7 +13,7 @@
 - Added [Hour](Date-and-Time-Functions-(DateUtils.xml)#hour) function
 - Added [Minute](Date-and-Time-Functions-(DateUtils.xml)#minute) function
 - Added [Second](Date-and-Time-Functions-(DateUtils.xml)#second) function
-- Added Century function
+- Added [Century](Date-and-Time-Functions-(DateUtils.xml)#century) function
 - Added Phi function to return Golden Ratio
 - Added RandomString function (to document, test)
 - Added RandomItem function (to document, test)
@@ -29,7 +29,7 @@
 - Added Sign function
 - Added FindStringLast function finding last index of a target (to document)
 - Added QUOTIENT function (to join the MODULO function) (to document)
-- Added INT function to round towards 0 (to document)
+- Added INT function to round towards 0
 - Added WEEKNUM function
 - Added WORKDAY function
 - Added TOTIME function

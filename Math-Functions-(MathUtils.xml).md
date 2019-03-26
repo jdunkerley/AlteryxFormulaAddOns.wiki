@@ -4,6 +4,17 @@ This provides some additional math functions.
 
 **Unit tests for all these functions in [MathUtils.Test](https://github.com/jdunkerley/AlteryxFormulaAddOns/tree/master/MathUtils.Test) folder.**
 
+## Int ##
+
+**Syntax**: `INT(Number)`
+
+**Examples**:
+
+- `INT(1.25)` *returns* `1`
+- `INT(-2.25)` *returns* `-2`
+
+Rounds a number to the nearest integer which is equal to it or closer to 0.
+
 ## Modulo ##
 
 **Syntax**: `MODULO(Number, Divisor)`

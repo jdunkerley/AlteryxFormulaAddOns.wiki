@@ -11,6 +11,7 @@ A few additional general methods for data preparation.
 
 Math based functions that I havent got a better home for!
 
+- [Int](Math-Functions-(MathUtils.xml)#int): Rounds a number to nearest integer either equal to the number or closer to 0.
 - [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
 - [Sign](Math-Functions-(MathUtils.xml)#sign): Deteremines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
 - [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
@@ -87,6 +88,7 @@ Some additional functions for working with Dates and to a certain extent Times.
 
 A few extension methods for working with strings.
 
+- [FindStringLast](String-Functions-(StringUtils.xml)#findstringlast): Gets the position from the left of the last instance of a term in a string
 - [LeftPart](String-Functions-(StringUtils.xml)#leftpart): Gets the text before the first instance of a separator
 - [RightPart](String-Functions-(StringUtils.xml)#rightpart): Gets the text after the first instance of a separator
 - [Split](String-Functions-(StringUtils.xml)#split): Splits a string into tokens and then returns the specified instance *(C++)*
