@@ -43,6 +43,7 @@ These return the specified part as a number. Some of the functions now have buil
 - `Month(dt)`: Gets the month number for a date or datetime [1-12]
 - `Day(dt)`: Get the day of the month for a date or datetime [1-31]
 - `OrdinalDay(dt)`: Gets the day of the year [1-366]
+- `WeekNum(dt)`: Gets the week number of a Datetime, with Sunday as start of week and January 1st in Week 1 [1-53]
 - `Weekday(dt)`: Gets the day of the week [Sunday (0) through to Saturday (6)]
 - `Hour(dt)`: Get the hour part of a DateTime or Time [0-23]
 - `Minute(dt)`: Gets the minute part of a DateTime or Time [0-59]
@@ -50,9 +51,16 @@ These return the specified part as a number. Some of the functions now have buil
 
 ## Period Start and End: Gets the beginning or end of specified periods
 
-It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilites.
+It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilites:
 
-
+- `YearEnd(dt)`: Get Last Day of Year
+- `YearStart(dt)`: Get First Day of Year
+- `QuarterEnd(dt)`: Get Last Day of Quarter
+- `QuarterStart(dt)`: Get First Day of Quarter
+- `MonthEnd(dt)`: Get Last Day of Month
+- `MonthStart(dt)`: Get First Day of Month
+- `WeekEnd(dt)`: Get first Saturday after or equal to date
+- `WeekStart(dt)`: Get first Sunday before or equal to date
 
 ## Parse and Create: shorthand to make dates from strings or numbers
 
@@ -64,7 +72,9 @@ It is often useful to be able to round a date down or up to the period start or 
 
 # An Overview of the Code Behind
 
-These functions are built on top the Custom Function SDK. There are two ways to create a new function - either in [XML](https://jdunkerley.co.uk/2016/08/13/beyond-alteryx-macros-part-2-how-to-create-an-xml-macro-function/) or in [C++](https://jdunkerley.co.uk/2019/01/26/creating-an-alteryx-custom-function-in-c/). All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/). The code is structured as follows:
+All of this project is open source and if you would like to contribute I would value the submission. All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/), below is a quick overview of the code and set up I use to develop the functions.
+
+These functions are built on top the Custom Function SDK. There are two ways to create a new function - either in [XML](https://jdunkerley.co.uk/2016/08/13/beyond-alteryx-macros-part-2-how-to-create-an-xml-macro-function/) or in [C++](https://jdunkerley.co.uk/2019/01/26/creating-an-alteryx-custom-function-in-c/).  The code is structured as follows:
 
 ```
 ├── AlteryxAbacus

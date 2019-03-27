@@ -57,6 +57,7 @@ Some additional functions for working with Dates and to a certain extent Times.
 - [Year](Date-and-Time-Functions-(DateUtils.xml)#year): Gets the four digit year
 - [Century](Date-and-Time-Functions-(DateUtils.xml)#century): Gets the century for a date
 - [WeekDay](Date-and-Time-Functions-(DateUtils.xml)#weekday): Gets the day of the week [Sunday (0) through to Saturday (6)]
+- [WeekNum](Date-and-Time-Functions-(DateUtils.xml)#weeknum): Gets the week number of a Datetime, with Sunday as start of week and January 1st in Week 1 [1-53]
 - [Quarter](Date-and-Time-Functions-(DateUtils.xml)#quarter): Gets the quarter of the date [1-4]
 - [OrdinalDay](Date-and-Time-Functions-(DateUtils.xml)#ordinalday): Gets the day of the year [1-366]
 - [DatePart](Date-and-Time-Functions-(DateUtils.xml)#datepart): Replicates the SQL DatePart function, getting a specified part of the datetime input

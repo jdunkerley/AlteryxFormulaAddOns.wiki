@@ -119,7 +119,14 @@ Parse a string in Day Month Year format to a Date (copes without leading 0s and 
 
 **Examples**:
 
+- `DATEPART('d', '2010-12-21')` *returns* `21`
+- `DATEPART('mm', '2010-12-21')` *returns* `12`
+- `DATEPART('%y', '2010-12-21')` *returns* `2010`
+- `DATEPART('NOIDEA', '2010-12-21')` *returns* `NULL`
+- `DATEPART(NULL(), '2010-12-21')` *returns* `NULL`
+- `DATEPART('d', NULL())` *returns* `NULL`
 
+Returns a specified part of a datetime. This is returned a number.
 
 **Interval Specifiers**
 
