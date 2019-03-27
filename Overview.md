@@ -135,6 +135,8 @@ In terms of tooling to work on these, you will need a reasonable text editor (I 
 
 ## Testing
 
+![Unit Testing](assets\abacus\unittester.png)
+
 Testing is crucial when creating functions. I use the [CReW macros](http://www.chaosreignswithin.com/p/macros.html) to provide the List Runner macro. The following scripts and macros are in the repository to allow local testing:
 
 ```
