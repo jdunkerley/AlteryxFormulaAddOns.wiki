@@ -53,16 +53,38 @@ These return the specified part as a number. Some of the functions now have buil
 
 It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilites:
 
-- `YearEnd(dt)`: Get Last Day of Year
 - `YearStart(dt)`: Get First Day of Year
-- `QuarterEnd(dt)`: Get Last Day of Quarter
+- `YearEnd(dt)`: Get Last Day of Year
 - `QuarterStart(dt)`: Get First Day of Quarter
-- `MonthEnd(dt)`: Get Last Day of Month
+- `QuarterEnd(dt)`: Get Last Day of Quarter
 - `MonthStart(dt)`: Get First Day of Month
-- `WeekEnd(dt)`: Get first Saturday after or equal to date
+- `MonthEnd(dt)`: Get Last Day of Month
 - `WeekStart(dt)`: Get first Sunday before or equal to date
+- `WeekEnd(dt)`: Get first Saturday after or equal to date
 
 ## Parse and Create: shorthand to make dates from strings or numbers
+
+These are some quick functions for building dates either from strings, numbers or other datetimes:
+
+- `DateFromDMY(DMY)`: Parse a string in Day Month Year format to a Date (copes without leading 0s and different separators)
+- `DateFromMDY(MDY)`: Parse a string in Month Day Year format to a Date (copes without leading 0s and different separators)
+- `MakeDate(Year, Month, Day)`: Create a new date from Year, Month, Day
+- `MakeDateTime(Year, Month, Day, Hour, Minute, Second)`: Create a new `DateTime` from Year, Month, Day, Hour, Minute, Second
+- `MakeTime(Hour, Minute, Second)`: Create a new time from Hour, Minute, Second
+- `ToDate(dt)`: Truncate a `DateTime` to a `Date`
+- `ToDateTime(dt)`:	Appends midnight to a `Date` to create a `DateTime`
+- `ToTime(dt)`: Get the time from a `DateTime`, `Date` (defaults to `00:00:00`) or a `Time`.
+
+## Other Date Functions: business days and other bits and bobs
+
+Last few functions handle working day calculations and any other miscellaneous date tools I needed:
+
+- `DateAdd(Date,i,u)`: Equivalent to [DateTimeAdd](https://help.alteryx.com/current/Reference/Functions.htm?Highlight=datetimeadd) but returning a Date
+- `BusinessDays(StartDate, EndDate)`: Number of weekdays between two dates
+- `Workday(dt,days)`: Add or remove a specificed number of weekdays to a date (similar to Excel's Workday function but no support for holidays)
+- `IsLeapYear(Year)`: Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
+
+# Probability Distributions
 
 # Data Generation 
 
@@ -182,3 +204,5 @@ These scripts allow for manual installation if the analytic app fails. The final
 # Wrapping Up
 
 Hopefully these functions are helpful and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/) or raise an issue on GitHub.
+
+Likewise if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!
