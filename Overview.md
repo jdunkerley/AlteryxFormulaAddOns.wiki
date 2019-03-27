@@ -116,6 +116,12 @@ These functions don't really fit in any other category.
  - `HexBinX(X, Y, R)`: Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
  - `HexBinY(X, Y, R)`: Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
 
+ ## Aggregration Across Columns
+
+ - `Avg(Value1, Value2, ...)`: Average of a list of values ignoring `NULL`
+ - `Count(Value1, Value2, ...)`: Count of a list of values ignoring `NULL`
+ - `Sum(Val1, Val, ... )`: Sum of a list of values ignoring `NULL`
+
 # Variables
 
 # An Overview of the Code Behind
