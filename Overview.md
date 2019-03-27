@@ -99,6 +99,12 @@ Based on the Boost library, these functions allow computation of values on vario
 
 # Data Generation 
 
+These functions help with the generation of fake data.
+
+ - `RandomIPAddress(CIDR)`: Generates a random IP address, can be restricted to be within a CIDR block
+ - `RandomItem(Item1, Item2, Item3)`: Picks a random item from the input list (can be list of numbers or list of strings but must be one type)
+ - `RandomString(Pattern, CharSet1, ...)`: Generates a random string using a template to control format
+
 # General Utility
 
 These functions don't really fit in any other category.
