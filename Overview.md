@@ -167,6 +167,8 @@ The `Install - Debug.bat`, `Install - Release.bat` and `LinkDebug.ps1` will eith
 
 ## Documentation and Test Coverage
 
+![The Coverage Workflow](assets\abacus\coverage.png)
+
 A new addition in version 1.4 is a new workflow `Coverage.yxmd` which performs various static checks on the library. It looks for the following issues:
 
 - The name is in upper case
