@@ -1,34 +1,34 @@
-# An Overview of the Alteryx Abacus AddIn
+# An Overview of the Alteryx Abacus Add In
 
 ![Abacus Logo](https://github.com/jdunkerley/AlteryxFormulaAddOns/raw/master/abacus.png)
 
-The Abacus addin is a collection of custom functions that make writing expressions in Alteryx easier or give new functionality. Originally created to make my life easier, they have grown into a power extension for Alteryx that can speed up creation of complicated formulae. They focus in on a few key themes:
+The Abacus add in is a collection of custom functions that make writing expressions in Alteryx easier or gives completely new functionality (such as variables). Originally created to make my life easier, they have grown into a powerful extension for Alteryx that can speed up creation of complicated formulae. They focus in on a few key themes:
 
 - Date and Time
 - Probability Distributions
 - Data Generation
 - General Utility
-- Variables
+- Variables (new in v1.4)
 
-In general, the functions have come either from my own wants for easier ways to do things or more commonly from ideas when answering questions in the community. This document gives an overview of the function collection as it stands at version 1.4 (which should be released probably soon). 
+In general, the functions have come either from my own wants for easier ways to do things or more commonly from ideas when answering questions in the community. This document gives an overview of the collection as it stands at version 1.4 (which should be released very soon). 
 
-**Please always remember when using any SDK tool or function in a workflow, that the add in will then need to be installed on any machine you wish to run the workflow on.**
+**Please always remember when using any SDK tool or custom function in a workflow, that the add in will then need to be installed on any machine you wish to run the workflow on.**
 
 # Installation
 
 ![Analytic App Install](assets/abacus/analyticinstall.png)
 
-The best way to install the add in is to use the [Analytic App Installer](https://www.dropbox.com/s/k1mxuil6a3iavgr/Installer.yxwz?dl=0). This app should download from GitHub, extract and install the add in into Alteryx. If it doesn't work you can get the direct download following the instructions below.
+The best way to install the add in is to use the [Analytic App Installer](https://www.dropbox.com/s/k1mxuil6a3iavgr/Installer.yxwz?dl=0). This app should download from GitHub, extract and install the add in into Alteryx. If it doesn't work, you can get the direct download following the instructions below.
 
 The newest release is always available from [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/releases/latest). In each release you will find the following kind of structure:
 
 ![Release 1.3](assets/abacus/installfiles.png)
 
-The two zip files contain the actual add in (`AlteryxAbacus.v.1.3.0.0.zip`) and the set of test workflows (`AlteryxAbacus.v.1.3.0.0.Tests.zip`). The `Manual.pdf` contains a snapshot of the [documentation wiki](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki) produced when the relase was packaged. Finally, the source code is included as both a zip and a tar.gz file.
+The two zip files contain the actual add in (`AlteryxAbacus.v.1.3.0.0.zip`) and the set of test workflows (`AlteryxAbacus.v.1.3.0.0.Tests.zip`). The `Manual.pdf` contains a snapshot of the [documentation wiki](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki) produced when the release was packaged. Finally, the source code is included as both a zip and a tar.gz file.
 
-To install onto Alteryx Designer (or Server), you just need to download the main zip file. You can then extract it and run `Install.bat`. This should install the functions into Alteryx. To uninstall, run `Uninstall.bat`. These scripts have been tested on Windows 10, but will need administrator access to run. There is also a couple of Windows 7 compatible scripts included in the zip file. 
+To install onto Alteryx Designer (or Server), you just need to download the main zip file. You can then extract it and run `Install.bat`. This should install the functions into Alteryx. To uninstall, run `Uninstall.bat`. These scripts have been tested on Windows 10 but will need administrator access to run. There is also a couple of Windows 7 compatible scripts (`Install Win7.bat`, `Uninstall Win7.bat`) included in the zip file. 
 
-# [Date and Time](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki/Date-and-Time-Functions-%28DateUtils.xml%29)
+# Date and Time
 
 These functions make working with and manipulating dates easier. They break into a couple of collections:
 
@@ -38,7 +38,7 @@ These return the specified part as a number. Some of the functions now have buil
 
 - `DatePart(interval, dt)`: Replicates the SQL DatePart function, getting a specified part of the datetime input
 - `Century(dt)`: Gets the century for a date
-- `Year(dt)`: Gets the four digit year
+- `Year(dt)`: Gets the four-digit year
 - `Quarter(dt)`: Gets the quarter of the date [1-4]
 - `Month(dt)`: Gets the month number for a date or datetime [1-12]
 - `Day(dt)`: Get the day of the month for a date or datetime [1-31]
@@ -51,7 +51,7 @@ These return the specified part as a number. Some of the functions now have buil
 
 ## Period Start and End: Gets the beginning or end of specified periods
 
-It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilites:
+It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilities:
 
 - `YearStart(dt)`: Get First Day of Year
 - `YearEnd(dt)`: Get Last Day of Year
@@ -81,20 +81,40 @@ Last few functions handle working day calculations and any other miscellaneous d
 
 - `DateAdd(Date,i,u)`: Equivalent to [DateTimeAdd](https://help.alteryx.com/current/Reference/Functions.htm?Highlight=datetimeadd) but returning a Date
 - `BusinessDays(StartDate, EndDate)`: Number of weekdays between two dates
-- `Workday(dt,days)`: Add or remove a specificed number of weekdays to a date (similar to Excel's Workday function but no support for holidays)
+- `Workday(dt,days)`: Add or remove a specified number of weekdays to a date (similar to Excel's Workday function but no support for holidays)
 - `IsLeapYear(Year)`: Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
 
 # Probability Distributions
+
+Based on the Boost library, these functions allow computation of values on various probability curves:
+
+ - `ChiDist(X, DegreesOfFreedom)`: Compute CDF on Chi Squared distribution
+ - `ChiInv(P, DegreesOfFreedom)`: Compute inverse CDF on Chi Squared distribution
+ - `LogNormDist(X, Location, Scale, Cuml)`: Compute PDF or CDF on Log Normal distribution
+ - `LogNormInv(P, Location, Scale)`: Compute inverse CDF on Log Normal distribution
+ - `NormDist(X, Mean, StDev, Cuml)`: Compute PDF or CDF on Normal distribution
+ - `NormInv(X, Mean, StDev)`: Compute inverse CDF on Normal distribution
+ - `TDist(X, DegreesOfFreedom)`: Compute two tailed Student T distribution
+ - `TInv(X, DegreesOfFreedom)`: Compute inverse two tailed Student T distribution
 
 # Data Generation 
 
 # General Utility
 
+These functions don't really fit in any other category.
+
+## Geometry
+
+ - `Deg(Radians)`: Convert radians to degrees
+ - `Rad(Degrees)`: Convert degrees to radians
+ - `HexBinX(X, Y, R)`: Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
+ - `HexBinY(X, Y, R)`: Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
+
 # Variables
 
 # An Overview of the Code Behind
 
-All of this project is open source and if you would like to contribute I would value the submission. All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/), below is a quick overview of the code and set up I use to develop the functions.
+All of this project is open source and if you would like to contribute, I would value the submission. All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/), below is a quick overview of the code and set up I use to develop the functions.
 
 These functions are built on top the Custom Function SDK. There are two ways to create a new function - either in [XML](https://jdunkerley.co.uk/2016/08/13/beyond-alteryx-macros-part-2-how-to-create-an-xml-macro-function/) or in [C++](https://jdunkerley.co.uk/2019/01/26/creating-an-alteryx-custom-function-in-c/).  The code is structured as follows:
 
@@ -129,9 +149,9 @@ These functions are built on top the Custom Function SDK. There are two ways to 
 └── StringUtils.xml
 ```
 
-The XML files contain the function definitions (both for the macro functions and the C++ based ones). They are separated by category. The C++ code is all contained in a single Visual Studio project. In general, I again keep each set of functionality in its own `cpp` file making them easier to handle.
+The XML files contain the function definitions (both for the macro functions and the C++ based ones). They are separated by category. The C++ code is all contained in a single Visual Studio project. In general, I again keep each set of functionalities in its own `cpp` file making them easier to handle.
 
-In terms of tooling to work on these, you will need a reasonable text editor (I would recommend [Visual Studio Code](https://code.visualstudio.com/)) and a copy of [Visual Studio](https://visualstudio.microsoft.com/vs/) to work on the C++ code (Community edition is fine). In addition, I use the [boost library](https://www.boost.org/) (currently I use v1.67) which you will need to downlaod and reference for the C++ code.
+In terms of tooling to work on these, you will need a reasonable text editor (I would recommend [Visual Studio Code](https://code.visualstudio.com/)) and a copy of [Visual Studio](https://visualstudio.microsoft.com/vs/) to work on the C++ code (Community edition is fine). In addition, I use the [boost library](https://www.boost.org/) (currently I use v1.67) which you will need to download and reference for the C++ code.
 
 ## Testing
 
@@ -150,7 +170,7 @@ Testing is crucial when creating functions. I use the [CReW macros](http://www.c
 └── RunUnitTests.yxmd
 ```
 
-The `Install - Debug.bat`, `Install - Release.bat` and `LinkDebug.ps1` will either install the output of a debug or release build into Alteryx. The `LinkDebug` script establishes a symbolic link allowing quick modification while developing. The `RunUnitTests.ps1` script will run the `RunUnitTests.yxmd` workflow in all installed instances using the `AlteryxEngineCmd.exe`. This workflow seeks all workflows in folders ending with `.Test` in the folder name. In general, I keep a test workflow for each function in a folder named after the XML file containing the functions. For example to test the `StringUtils`:
+The `Install - Debug.bat`, `Install - Release.bat` and `LinkDebug.ps1` will either install the output of a debug or release build into Alteryx. The `LinkDebug` script establishes a symbolic link allowing quick modification while developing. The `RunUnitTests.ps1` script will run the `RunUnitTests.yxmd` workflow in all installed instances using the `AlteryxEngineCmd.exe`. This workflow seeks all workflows in folders ending with `.Test` in the folder name. In general, I keep a test workflow for each function in a folder named after the XML file containing the functions. For example, to test the `StringUtils`:
 
 ```
 ├── StringUtils.Test
@@ -203,10 +223,10 @@ These scripts are responsible for creating a new release package. This will loca
 ├── Uninstall Win7.bat
 ```
 
-These scripts allow for manual installation if the analytic app fails. The final steps of creating a release is to package up the tests scripts into their own zip file and to create a PDF document based on the wiki pages (this is done using Pandoc).
+These scripts allow for manual installation if the analytic app fails. The final steps of creating a release is to package up the test workflows into their own zip file and to create a PDF document based on the wiki pages (this is done using Pandoc).
 
 # Wrapping Up
 
-Hopefully these functions are helpful and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/) or raise an issue on GitHub.
+Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/) or raise an issue on GitHub.
 
-Likewise if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!
+Likewise, if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!

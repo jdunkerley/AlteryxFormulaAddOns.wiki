@@ -83,7 +83,7 @@ Some additional functions for working with Dates and to a certain extent Times.
 
 - [DateAdd](Date-and-Time-Functions-(DateUtils.xml)#dateadd): Equivalent to [DateTimeAdd](https://help.alteryx.com/current/Reference/Functions.htm?Highlight=datetimeadd) but returning a Date
 - [BusinessDays](Date-and-Time-Functions-(DateUtils.xml)#businessdays): Number of weekdays between two dates
-- [Workday](Date-and-Time-Functions-(DateUtils.xml)#workday): Add or remove a specificed number of weekdays to a date (similar to Excel's Workday function but no support for holidays)
+- [Workday](Date-and-Time-Functions-(DateUtils.xml)#workday): Add or remove a specified number of weekdays to a date (similar to Excel's Workday function but no support for holidays)
 - [IsLeapYear](Date-and-Time-Functions-(DateUtils.xml)#isleapyear): Is a year a leap year *(takes a year not a date as an input use `IsLearYear(Year([Date])`)*
 
 ### [StringUtils](String-Functions-(StringUtils.xml)) ###
