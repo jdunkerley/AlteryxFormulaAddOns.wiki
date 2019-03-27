@@ -227,6 +227,6 @@ These scripts allow for manual installation if the analytic app fails. The final
 
 # Wrapping Up
 
-Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/) or raise an issue on GitHub.
+Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me (jdunkerley79) on the [community](https://community.alteryx.com/) or raise an issue on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns).
 
 Likewise, if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!
