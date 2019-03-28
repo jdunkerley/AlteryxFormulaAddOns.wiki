@@ -5,7 +5,27 @@ A few additional general methods for data preparation.
 - [Version](Miscellaneous-Functions-(MiscUtils.xml#version): Gets the major and minor version of the Alteryx Engine as a number *(C++)*
 - [IfNull](Miscellaneous-Functions-(MiscUtils.xml#ifnull): If first value is null return second
 - [Coalesce](Miscellaneous-Functions-(MiscUtils.xml#coalesce): Given list of values return first non null value *(C++)*
-- [ReportError](Miscellaneous-Functions-(MiscUtils.xml#ReportError): Raise an error from a formula if a confition is met, otherwise return a specified value *(C++)*
+- [ReportError](Miscellaneous-Functions-(MiscUtils.xml#reporterror): Raise an error from a formula if a confition is met, otherwise return a specified value *(C++)*
+- [LogToFile](Miscellaneous-Functions-(MiscUtils.xml#logtofile): Write a message to a log file *(C++)*
+- `RangeJoin(Value, RangeCSV)`:	Finds the first value in the `RangeCSV` parameter which is greater than or equal to the `Value` argument. *(C++)*
+
+#### Variables ... ####
+
+**These are very experimental so please use with caution**. 
+
+- [VarPrint](Miscellaneous-Functions-(MiscUtils.xml#varprint): Lists all current variable names and values to a string table *(C++)*
+- [VarReset](Miscellaneous-Functions-(MiscUtils.xml#varreset): Clears the internal caches of all variables. Can take a `Key` parameter to delete just that variable *(C++)*
+- [VarNum](Miscellaneous-Functions-(MiscUtils.xml#varnum): Retrieves (if no `Value` argument passed) or stores a number value in the `Key` variable *(C++)*
+- [VarNumExists](Miscellaneous-Functions-(MiscUtils.xml#varnumexists): Returns true if a number variable exists, false otherwise *(C++)*
+- [VarText](Miscellaneous-Functions-(MiscUtils.xml#vartext): Retrieves (if no `Value` argument passed) or stores a string value in the `Key` variable *(C++)*
+- [VarTextExists](Miscellaneous-Functions-(MiscUtils.xml#vartextexists): Returns true if a string variable exists, false otherwise *(C++)*
+- [VarListExists](Miscellaneous-Functions-(MiscUtils.xml#varlistexists): Returns true if a list variable exists, false otherwise *(C++)*
+- [VarListLength](Miscellaneous-Functions-(MiscUtils.xml#varlistlength): Returns the current length of a list if it exists, or NULL if the list does not exist *(C++)*
+- [VarListAdd](Miscellaneous-Functions-(MiscUtils.xml#varlistadd): Adds an item to a list variable (creating a new list if needed) at the end of the list *(C++)*
+- [VarListInsert](Miscellaneous-Functions-(MiscUtils.xml#varlistinsert): Inserts an item into a list (creating a new list if needed) at specified index. If `Index` is negative accesses from the end of the array backwards *(C++)*
+- [VarListSet](Miscellaneous-Functions-(MiscUtils.xml#varlistset): Sets an item in an existing list at specified index. If `Index` is negative accesses from the end of the array backwards *(C++)*
+- [VarListRemove](Miscellaneous-Functions-(MiscUtils.xml#varlistremove): Removes an item from a list variable at specified index. If `Index` is negative accesses from the end of the array backwards *(C++)*
+- [VarListGet](Miscellaneous-Functions-(MiscUtils.xml#varlistget): Gets a value from a list variable at the specified index. If `Index` is negative accesses from the end of the array backwards *(C++)*
 
 ### [MathUtils](Math-Functions-(MathUtils.xml)) ###
 
@@ -15,22 +35,22 @@ Math based functions that I havent got a better home for!
 - [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
 - [Quotient](Math-Functions-(MathUtils.xml)#quotient): Returns the integer part of a division
 - [Sign](Math-Functions-(MathUtils.xml)#sign): Deteremines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
-- [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
-- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
+- [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre *(C++)*
+- [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre *(C++)* 
 - [Rand_Triangular](Math-Functions-(MathUtils.xml)#rand_triangular): Given a uniform random number transform into a triangular distributed random
 - [Avg](Math-Functions-(MathUtils.xml)#avg): Average of a list of values ignoring `NULL` *(C++)*
 - [Count](Math-Functions-(MathUtils.xml)#count): Count of a list of values ignoring `NULL` *(C++)*
 - [Sum](Math-Functions-(MathUtils.xml)#sum): Sum of a list of values ignoring `NULL` *(C++)*
 - [Deg](Math-Functions-(MathUtils.xml)#deg): Convert radians to degrees
 - [Rad](Math-Functions-(MathUtils.xml)#rad): Convert degrees to radians
-- [NormDist](Math-Functions-(MathUtils.xml)#normdist): Compute PDF or CDF on Normal distribution
-- [NormInv](Math-Functions-(MathUtils.xml)#norminv): Compute inverse CDF on Normal distribution
-- [LogNormDist](Math-Functions-(MathUtils.xml)#lognormdist): Compute PDF or CDF on Log Normal distribution
-- [LogNormInv](Math-Functions-(MathUtils.xml)#lognorminv): Compute inverse CDF on Log Normal distribution
-- [TDist](Math-Functions-(MathUtils.xml)#tdist): Compute two tailed Student T distribution
-- [TInv](Math-Functions-(MathUtils.xml)#tinv): Compute inverse two tailed Student T distribution
-- [ChiDist](Math-Functions-(MathUtils.xml)#chidist): Compute CDF on Chi Squared distribution
-- [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Chi Squared distribution
+- [NormDist](Math-Functions-(MathUtils.xml)#normdist): Compute PDF or CDF on Normal distribution *(C++)*
+- [NormInv](Math-Functions-(MathUtils.xml)#norminv): Compute inverse CDF on Normal distribution *(C++)*
+- [LogNormDist](Math-Functions-(MathUtils.xml)#lognormdist): Compute PDF or CDF on Log Normal distribution *(C++)*
+- [LogNormInv](Math-Functions-(MathUtils.xml)#lognorminv): Compute inverse CDF on Log Normal distribution *(C++)*
+- [TDist](Math-Functions-(MathUtils.xml)#tdist): Compute two tailed Student T distribution *(C++)*
+- [TInv](Math-Functions-(MathUtils.xml)#tinv): Compute inverse two tailed Student T distribution *(C++)*
+- [ChiDist](Math-Functions-(MathUtils.xml)#chidist): Compute CDF on Chi Squared distribution *(C++)*
+- [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Chi Squared distribution *(C++)*
 - [Phi](Math-Functions-(MathUtils.xml)#phi): Returns the golden ratio constant.
 - [RandTriangular](Math-Functions-(MathUtils.xml)#randtriangular): Produces a random number from a triangular distribution
 
@@ -101,9 +121,9 @@ A few extension methods for working with strings.
 
 #### Data Generation ####
 
-- [RandomIPAddress](String-Functions-(StringUtils.xml)#randomipaddress): Generates a random IP address, can be restricted to be within a CIDR block
-- [RandomItem](String-Functions-(StringUtils.xml)#randomitem): Picks a random item from the input list (can be list of numbers or list of strings but must be one type)
-- [RandomString](String-Functions-(StringUtils.xml)#randomstring): Generates a random string using a template to control format
+- [RandomIPAddress](String-Functions-(StringUtils.xml)#randomipaddress): Generates a random IP address, can be restricted to be within a CIDR block *(C++)*
+- [RandomItem](String-Functions-(StringUtils.xml)#randomitem): Picks a random item from the input list (can be list of numbers or list of strings but must be one type) *(C++)*
+- [RandomString](String-Functions-(StringUtils.xml)#randomstring): Generates a random string using a template to control format *(C++)*
 
 #### Retired Functions ####
 

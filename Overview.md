@@ -141,7 +141,7 @@ A couple of functions to convert to and from Roman numerals (based on an idea fr
 
 This is a specialist function to allow for a simple VLookup style join. If you take a list of value in ascending order and join together into a comma separated string, then this function will return first value equal to or above the input value.
 
-- `RangeJoin(Value, RangeCSV)`:	Finds the first value in the `RangeCSV` parameter which is greater than or equal to the `Value` argument.
+ - `RangeJoin(Value, RangeCSV)`:	Finds the first value in the `RangeCSV` parameter which is greater than or equal to the `Value` argument.
 
 ## General Mathematical Functions
 
@@ -153,7 +153,7 @@ This is a specialist function to allow for a simple VLookup style join. If you t
 
  ## General String Functions 
 
-  - `FindStringLast(String, Target)`: Gets the position from the left of the last instance of a term in a string
+ - `FindStringLast(String, Target)`: Gets the position from the left of the last instance of a term in a string
  - `LeftPart(String, Separator)`: Gets the text before the first instance of a separator
  - `RightPart(String, Separator)`: Gets the text after the first instance of a separator
  - `Split(String, Delimeter, Index)`: Splits a string into tokens and then returns the specified instance
