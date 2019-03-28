@@ -124,7 +124,7 @@ Functions to handle dealing with NULL easier.
  - `HexBinX(X, Y, R)`: Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
  - `HexBinY(X, Y, R)`: Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
 
- ## Aggregration Across Columns
+ ## Aggregation Across Columns
 
  - `Avg(Value1, Value2, ...)`: Average of a list of values ignoring `NULL`
  - `Count(Value1, Value2, ...)`: Count of a list of values ignoring `NULL`
@@ -148,7 +148,7 @@ This is a specialist function to allow for a simple VLookup style join. If you t
  - `Int(Value)`: Rounds a number to nearest integer either equal to the number or closer to 0.
  - `Modulo(Dividend, Divisor)`: General Double Based Modulo function
  - `Quotient(Dividend, Divisor)`: Returns the integer part of a division
- - `Sign(Value)`: Deteremines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
+ - `Sign(Value)`: Determines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
  - `Phi()`: Returns the golden ratio constant.
 
  ## General String Functions 
@@ -156,7 +156,7 @@ This is a specialist function to allow for a simple VLookup style join. If you t
  - `FindStringLast(String, Target)`: Gets the position from the left of the last instance of a term in a string
  - `LeftPart(String, Separator)`: Gets the text before the first instance of a separator
  - `RightPart(String, Separator)`: Gets the text after the first instance of a separator
- - `Split(String, Delimeter, Index)`: Splits a string into tokens and then returns the specified instance
+ - `Split(String, Delimiter, Index)`: Splits a string into tokens and then returns the specified instance
 
  ## Developer Functions
 
@@ -164,11 +164,11 @@ This is a specialist function to allow for a simple VLookup style join. If you t
 
  - `Version()`: Gets the major and minor version of the Alteryx Engine as a number 
  - `LogToFile(ReturnValue, FileName, Message)`: Write a message to a log file
- - `ReportError(Condition, Message, ReturnValue)`: Raise an error from a formula if a confition is met, otherwise return a specified value
+ - `ReportError(Condition, Message, ReturnValue)`: Raise an error from a formula if a condition is met, otherwise return a specified value
 
 # Variables
 
-Variables are brand new in version 1.4 and add a whole new dimension of capabilities within formula tool. You can do things like implement a Newton Raphson solver using the generate rows tool, or create a grouped running total in a formula tool with out resorting the data. **They are very experimental so please use with caution**. Documentation on these new functions is also not yet complete.
+Variables are brand new in version 1.4 and add a whole new dimension of capabilities within formula tool. You can do things like implement a Newton Raphson solver using the generate rows tool or create a grouped running total in a formula tool without resorting the data. **They are very experimental so please use with caution**. Documentation on these new functions is also not yet complete.
 
 Variables come in 3 types:
 
