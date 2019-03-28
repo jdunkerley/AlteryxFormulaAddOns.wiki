@@ -13,6 +13,7 @@ Math based functions that I havent got a better home for!
 
 - [Int](Math-Functions-(MathUtils.xml)#int): Rounds a number to nearest integer either equal to the number or closer to 0.
 - [Modulo](Math-Functions-(MathUtils.xml)#modulo): General Double Based Modulo function
+- [Quotient](Math-Functions-(MathUtils.xml)#quotient): Returns the integer part of a division
 - [Sign](Math-Functions-(MathUtils.xml)#sign): Deteremines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
 - [HexBinX](Math-Functions-(MathUtils.xml)#hexbinx): Given an X,Y point and optional radius, get X co-ordinate of hexagonal bin's centre
 - [HexBinY](Math-Functions-(MathUtils.xml)#hexbiny): Given an X,Y point and optional radius get Y co-ordinate of hexagonal bin's centre 
@@ -31,6 +32,7 @@ Math based functions that I havent got a better home for!
 - [ChiDist](Math-Functions-(MathUtils.xml)#chidist): Compute CDF on Chi Squared distribution
 - [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Chi Squared distribution
 - [Phi](Math-Functions-(MathUtils.xml)#phi): Returns the golden ratio constant.
+- [RandTriangular](Math-Functions-(MathUtils.xml)#randtriangular): Produces a random number from a triangular distribution
 
 ### [DateUtils](Date-and-Time-Functions-(DateUtils.xml)) ###
 

@@ -96,6 +96,7 @@ Based on the Boost library, these functions allow computation of values on vario
  - `NormInv(X, Mean, StDev)`: Compute inverse CDF on Normal distribution
  - `TDist(X, DegreesOfFreedom)`: Compute two tailed Student T distribution
  - `TInv(X, DegreesOfFreedom)`: Compute inverse two tailed Student T distribution
+ - `RandTriangular(Prob, Min, Mode, Max)`: Produces a random number from a triangular distribution
 
 # Data Generation 
 
@@ -108,6 +109,13 @@ These functions help with the generation of fake data.
 # General Utility
 
 These functions don't really fit in any other category.
+
+## Handling Nulls
+
+Functions to handle dealing with NULL easier.
+
+ - `Coalesce(Val1, Val, ... )`: Given list of values return first non null value *(C++)*
+ - `IfNull(Val1, Val2)`: If first value is null return second
 
 ## Geometry
 
@@ -122,7 +130,72 @@ These functions don't really fit in any other category.
  - `Count(Value1, Value2, ...)`: Count of a list of values ignoring `NULL`
  - `Sum(Val1, Val, ... )`: Sum of a list of values ignoring `NULL`
 
+## Roman Numerals
+
+A couple of functions to convert to and from Roman numerals (based on an idea from Ken Black)
+
+ - `ToRoman(Value)`: Given a number between 0 and 5000, convert to Roman numerals
+ - `FromRoman(Value)`: Given Roman numeral convert to a number
+
+## RangeJoin
+
+This is a specialist function to allow for a simple VLookup style join. If you take a list of value in ascending order and join together into a comma separated string, then this function will return first value equal to or above the input value.
+
+- `RangeJoin(Value, RangeCSV)`:	Finds the first value in the `RangeCSV` parameter which is greater than or equal to the `Value` argument.
+
+## General Mathematical Functions
+
+ - `Int(Value)`: Rounds a number to nearest integer either equal to the number or closer to 0.
+ - `Modulo(Dividend, Divisor)`: General Double Based Modulo function
+ - `Quotient(Dividend, Divisor)`: Returns the integer part of a division
+ - `Sign(Value)`: Deteremines the sign of a number (-1 if less than 0, 1 if greater than, 0 otherwise)
+ - `Phi()`: Returns the golden ratio constant.
+
+ ## General String Functions 
+
+  - `FindStringLast(String, Target)`: Gets the position from the left of the last instance of a term in a string
+ - `LeftPart(String, Separator)`: Gets the text before the first instance of a separator
+ - `RightPart(String, Separator)`: Gets the text after the first instance of a separator
+ - `Split(String, Delimeter, Index)`: Splits a string into tokens and then returns the specified instance
+
+ ## Developer Functions
+
+ These are quite specialised but make development of new functions or advanced formulae easier.
+
+ - `Version()`: Gets the major and minor version of the Alteryx Engine as a number 
+ - `LogToFile(ReturnValue, FileName, Message)`: Write a message to a log file
+ - `ReportError(Condition, Message, ReturnValue)`: Raise an error from a formula if a confition is met, otherwise return a specified value
+
 # Variables
+
+Variables are brand new in version 1.4 and add a whole new dimension of capabilities within formula tool. You can do things like implement a Newton Raphson solver using the generate rows tool, or create a grouped running total in a formula tool with out resorting the data. **They are very experimental so please use with caution**. Documentation on these new functions is also not yet complete.
+
+Variables come in 3 types:
+
+- Number (stored as a double but can be read from any numeric type)
+- String (stored as a Unicode value but any text or datetime field as input)
+- List (a resizable array of values allowing addition, removal and random access)
+
+Variables exist for the execution of a workflow and can be passed between tools. I have not done sufficient experimentation with macros to know how they play with these. The list of functions for working with variables is:
+
+ - `VarPrint()`: Lists all current variable names and values to a string table.
+ - `VarReset()`: Clears the internal caches of all variables. Can take a `Key` parameter to delete just that variable.
+ - `VarNum(Key[, Value])`: Retrieves (if no `Value` argument passed) or stores a number value in the `Key` variable.
+ - `VarNumExists(Key)`: Returns true if a number variable exists, false otherwise.
+ - `VarText(Key[, Value])`: Retrieves (if no `Value` argument passed) or stores a string value in the `Key` variable.
+ - `VarTextExists(Key)`: Returns true if a string variable exists, false otherwise.
+
+## Lists
+
+Interacting with a list of values requires some more functions. You need the ability to check the list exists, get the length, access a value, set a value and delete a value. Indexes start from 0.
+
+ - `VarListExists(Key)`: Returns true if a list variable exists, false otherwise.
+ - `VarListLength(Key)`: Returns the current length of a list if it exists, or NULL if the list does not exist.
+ - `VarListAdd(Key, Value)`: Adds an item to a list variable (creating a new list if needed) at the end of the list.
+ - `VarListInsert(Key, Index, Value)`: Inserts an item into a list (creating a new list if needed) at specified index. If `Index` is negative accesses from the end of the array backwards.
+ - `VarListSet(Key, Index, Value)`: Sets an item in an existing list at specified index. If `Index` is negative accesses from the end of the array backwards.
+ - `VarListRemove(Key, Index)`: Removes an item from a list variable at specified index. If `Index` is negative accesses from the end of the array backwards.
+ - `VarListGet(Key, Index)`: Gets a value from a list variable at the specified index. If `Index` is negative accesses from the end of the array backwards.
 
 # An Overview of the Code Behind
 
@@ -239,6 +312,6 @@ These scripts allow for manual installation if the analytic app fails. The final
 
 # Wrapping Up
 
-Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me (jdunkerley79) on the [community](https://community.alteryx.com/) or raise an issue on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns).
+Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/)  (jdunkerley79) or raise an issue on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns).
 
 Likewise, if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!
