@@ -18,7 +18,7 @@ In general, the functions have come either from my own wants for easier ways to 
 
 ![Analytic App Install](assets/abacus/analyticinstall.png)
 
-The best way to install the add in is to use the [Analytic App Installer](https://www.dropbox.com/s/k1mxuil6a3iavgr/Installer.yxwz?dl=0). This app should download from GitHub, extract and install the add in into Alteryx. If it doesn't work, you can get the direct download following the instructions below.
+The best way to install the add in is to use the [Analytic App Installer](https://www.dropbox.com/s/k1mxuil6a3iavgr/Installer.yxwz?dl=0). This app should download from GitHub, then extract and install the add in into Alteryx. If it doesn't work, you can get the direct download following the instructions below.
 
 The newest release is always available from [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/releases/latest). In each release you will find the following kind of structure:
 
@@ -34,7 +34,7 @@ These functions make working with and manipulating dates easier. They break into
 
 ## DatePart: Gets part of a date or time
 
-These return the specified part as a number. Some of the functions now have built in equivalents.
+These return the specified part as a number. Some of the functions now have built-in equivalents.
 
 - `DatePart(interval, dt)`: Replicates the SQL DatePart function, getting a specified part of the datetime input
 - `Century(dt)`: Gets the century for a date
@@ -51,7 +51,7 @@ These return the specified part as a number. Some of the functions now have buil
 
 ## Period Start and End: Gets the beginning or end of specified periods
 
-It is often useful to be able to round a date down or up to the period start or end. These functions provide that capabilities:
+It is often useful to be able to round a date down or up to the period start or end. These functions provide those capabilities:
 
 - `YearStart(dt)`: Get First Day of Year
 - `YearEnd(dt)`: Get Last Day of Year
@@ -62,9 +62,9 @@ It is often useful to be able to round a date down or up to the period start or 
 - `WeekStart(dt)`: Get first Sunday before or equal to date
 - `WeekEnd(dt)`: Get first Saturday after or equal to date
 
-## Parse and Create: shorthand to make dates from strings or numbers
+## Parse and Create: Shorthand to make dates from strings or numbers
 
-These are some quick functions for building dates either from strings, numbers or other datetimes:
+These are some quick functions for building dates either from strings, numbers, or other datetimes:
 
 - `DateFromDMY(DMY)`: Parse a string in Day Month Year format to a Date (copes without leading 0s and different separators)
 - `DateFromMDY(MDY)`: Parse a string in Month Day Year format to a Date (copes without leading 0s and different separators)
@@ -75,7 +75,7 @@ These are some quick functions for building dates either from strings, numbers o
 - `ToDateTime(dt)`:	Appends midnight to a `Date` to create a `DateTime`
 - `ToTime(dt)`: Get the time from a `DateTime`, `Date` (defaults to `00:00:00`) or a `Time`.
 
-## Other Date Functions: business days and other bits and bobs
+## Other Date Functions: Business days and other bits and bobs
 
 Last few functions handle working day calculations and any other miscellaneous date tools I needed:
 
@@ -86,7 +86,7 @@ Last few functions handle working day calculations and any other miscellaneous d
 
 # Probability Distributions
 
-Based on the Boost library, these functions allow computation of values on various probability curves:
+Based on the [Boost library](https://www.boost.org/), these functions allow computation of values on various probability curves:
 
  - `ChiDist(X, DegreesOfFreedom)`: Compute CDF on Chi Squared distribution
  - `ChiInv(P, DegreesOfFreedom)`: Compute inverse CDF on Chi Squared distribution
@@ -132,14 +132,14 @@ Functions to handle dealing with NULL easier.
 
 ## Roman Numerals
 
-A couple of functions to convert to and from Roman numerals (based on an idea from Ken Black)
+A couple of functions to convert to and from Roman numerals (based on an idea from [Ken Black](https://community.alteryx.com/t5/user/viewprofilepage/user-id/1700))
 
  - `ToRoman(Value)`: Given a number between 0 and 5000, convert to Roman numerals
  - `FromRoman(Value)`: Given Roman numeral convert to a number
 
 ## RangeJoin
 
-This is a specialist function to allow for a simple VLookup style join. If you take a list of value in ascending order and join together into a comma separated string, then this function will return first value equal to or above the input value.
+This is a specialist function to allow for a simple VLookup style join. If you take a list of values in ascending order and join together into a comma separated string, then this function will return first value equal to or above the input value.
 
  - `RangeJoin(Value, RangeCSV)`:	Finds the first value in the `RangeCSV` parameter which is greater than or equal to the `Value` argument.
 
@@ -168,7 +168,7 @@ This is a specialist function to allow for a simple VLookup style join. If you t
 
 # Variables
 
-Variables are brand new in version 1.4 and add a whole new dimension of capabilities within formula tool. You can do things like implement a Newton Raphson solver using the generate rows tool or create a grouped running total in a formula tool without resorting the data. **They are very experimental so please use with caution**. Documentation on these new functions is also not yet complete.
+Variables are brand new in version 1.4 and add a whole new dimension of capabilities within formula tool. You can do things like implement a Newton Raphson solver using the generate rows tool, or create a grouped running total in a formula tool without resorting the data. **They are very experimental so please use with caution**. Documentation on these new functions is also not yet complete.
 
 Variables come in 3 types:
 
@@ -187,7 +187,7 @@ Variables exist for the execution of a workflow and can be passed between tools.
 
 ## Lists
 
-Interacting with a list of values requires some more functions. You need the ability to check the list exists, get the length, access a value, set a value and delete a value. Indexes start from 0.
+Interacting with a list of values requires some more functions. You need the ability to check the list exists, get the length, access a value, set a value, and delete a value. Indexes start from 0.
 
  - `VarListExists(Key)`: Returns true if a list variable exists, false otherwise.
  - `VarListLength(Key)`: Returns the current length of a list if it exists, or NULL if the list does not exist.
@@ -199,7 +199,7 @@ Interacting with a list of values requires some more functions. You need the abi
 
 # An Overview of the Code Behind
 
-All of this project is open source and if you would like to contribute, I would value the submission. All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/), below is a quick overview of the code and set up I use to develop the functions.
+This whole project is open source and if you would like to contribute, I would value the submission. All of the code is open source and available on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns/), below is a quick overview of the code and set up I use to develop the functions.
 
 These functions are built on top the Custom Function SDK. There are two ways to create a new function - either in [XML](https://jdunkerley.co.uk/2016/08/13/beyond-alteryx-macros-part-2-how-to-create-an-xml-macro-function/) or in [C++](https://jdunkerley.co.uk/2019/01/26/creating-an-alteryx-custom-function-in-c/).  The code is structured as follows:
 
@@ -286,7 +286,7 @@ A new addition in version 1.4 is a new workflow `Coverage.yxmd` which performs v
 - An entry exists in the [function list](https://github.com/jdunkerley/AlteryxFormulaAddOns/blob/master/README.md)
 - A documentation entry has been created in the [wiki](https://github.com/jdunkerley/AlteryxFormulaAddOns/wiki)
 
-This workflow uses a lot of convention to ensure that the add in is well tested and documented. By using this technique, I have found various issues that I had missed in previous versions. While I expect some work would be needed, the `Coverage.yxmd` workflow could easily be adjusted to check any custom function add in.
+This workflow uses a lot of convention to ensure that the add in is well-tested and documented. By using this technique, I have found various issues that I had missed in previous versions. While I expect some work would be needed, the `Coverage.yxmd` workflow could easily be adjusted to check any custom function add in.
 
 ## Packaging
 
@@ -312,6 +312,6 @@ These scripts allow for manual installation if the analytic app fails. The final
 
 # Wrapping Up
 
-Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you got any issues or questions reach out to me on the [community](https://community.alteryx.com/)  (jdunkerley79) or raise an issue on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns).
+Hopefully these functions are helpful, and the notes here give you some details on how to use them and how they have been built and tested. If you have any issues or questions, reach out to me on the [community](https://community.alteryx.com/)  ([jdunkerley79](https://community.alteryx.com/t5/user/viewprofilepage/user-id/3554)) or raise an issue on [GitHub](https://github.com/jdunkerley/AlteryxFormulaAddOns).
 
 Likewise, if you would like to contribute with new functions or code corrections, I will welcome the Pull Requests!
