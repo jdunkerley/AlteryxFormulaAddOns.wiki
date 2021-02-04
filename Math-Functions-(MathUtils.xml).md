@@ -258,3 +258,56 @@ Computes the inverse of the right-tailed probability for a specified value of P 
 - `PHI()` *returns* 2.61803398875
 
 Returns the golden ratio constant.
+
+## GammaDist ##
+
+*C++ Function - GammaDist*
+
+**Syntax**: `GAMMADIST(X, Shape, Scale, Cumulative)`
+**Defaults:** *Scale* = 1, *Cumulative* = false
+
+Computes either probability mass function or cumulative distribution function value of x on a Gamma distribution with specified Shape (alpha) and Scale (beta).
+
+## GammaInv ##
+
+*C++ Function - GammaInv*
+
+**Syntax**: `GAMMAINV(P, Shape, Scale)`
+**Defaults:** *Scale* = 1
+
+Computes the inverse of cumulative distribution function value for a specified value of P on a Gamma distribution with specified Shape (alpha) and Scale (beta).
+
+## PoissonDist ##
+
+*C++ Function - PoissonDist*
+
+**Syntax**: `POISSONDIST(X, Mean, Cumulative)`
+**Defaults:** *Cumulative* = false
+
+Computes either probability mass function or cumulative distribution function value of x on a Poisson distribution with specified Mean.
+
+## PoissonInv ##
+
+*C++ Function - PoissonInv*
+
+**Syntax**: `PoissonINV(P, Mean)`
+
+Computes the inverse of cumulative distribution function value for a specified value of P on a Poisson distribution with specified Mean. Note that we're using the [integer round up](https://www.boost.org/doc/libs/1_75_0/libs/math/doc/html/math_toolkit/pol_tutorial/understand_dis_quant.html) methodology as this seemed to match the expected value in this case.
+
+## FDist ##
+
+*C++ Function - FDist*
+
+**Syntax**: `FDIST(X, DegreesOfFreedom1, DegreesOfFreedom2)`
+
+Computes the right tailed probability on an F distribution with specified degrees of freedom for a value of x.
+
+## FInv ##
+
+*C++ Function - FInv*
+
+**Syntax**: `FINV(P, DegreesOfFreedom1, DegreesOfFreedom2)`
+
+Computes the inverse of cumulative distribution function value for a specified value of P on the right tailed F distribution with specified degrees of freedom.
+
+
