@@ -59,6 +59,12 @@ Math based functions that I havent got a better home for!
 - [ChiInv](Math-Functions-(MathUtils.xml)#chiinv): Compute inverse CDF on Chi Squared distribution *(C++)*
 - [Phi](Math-Functions-(MathUtils.xml)#phi): Returns the golden ratio constant.
 - [RandTriangular](Math-Functions-(MathUtils.xml)#randtriangular): Produces a random number from a triangular distribution
+- [GammaDist](Math-Functions-(MathUtils.xml)#gammadist): Compute PDF or CDF on Gamma distribution *(C++)*
+- [GammaInv](Math-Functions-(MathUtils.xml)#gammainv): Compute inverse CDF on Gamma distribution *(C++)*
+- [PoissonDist](Math-Functions-(MathUtils.xml)#poissondist): Compute PDF or CDF on Poisson distribution *(C++)*
+- [PoissonInv](Math-Functions-(MathUtils.xml)#poissoninv): Compute inverse CDF on Poisson distribution *(C++)*
+- [FDist](Math-Functions-(MathUtils.xml)#Fdist): Compute right tailed F distribution *(C++)*
+- [FInv](Math-Functions-(MathUtils.xml)#Finv): Compute inverse right tailed F distribution *(C++)*
 
 ### [DateUtils](Date-and-Time-Functions-(DateUtils.xml)) ###
 
